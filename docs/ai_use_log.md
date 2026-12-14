@@ -50,3 +50,5 @@
 | 7. STROBE 15~22 | 부록 표 2(분기별 수치), 본문 신뢰구간 추가; 한계 2개(Europe PMC 전문 범위, 분류 오류와 비뚤림 방향) 추가; 재정 지원·이해 상충·자료 공개 문단 작성; 저장소 라이선스 파일 추가; 원고 유형(단신·Research Letter·원저)과 용어 설명 | 재정 지원 없음; Auctora 개발을 이해 상충으로 밝히기로 결정; 분량이 늘면 Research Letter 형식을 고집하지 않기로 함 |
 | 9. 저널 선택 | 후보 저널 규정 조사(Science Editing, European Science Editing, JAMA Network Open, JAMA, JAMA Internal Medicine), 비용·형식·AI 규정 정리; JAMA 2026 선행연구 2편(Perlis 등, AlFayyad 등) 찾아 서론·참고문헌에 추가(한·영) | JAMA를 원함; JAMA Network Open은 게재료(4,000달러) 때문에 제외; JAMA Internal Medicine 주제 적합성 질문; JAMA 본지 → Science Editing 순서로 결정 |
 | 9. JAMA판 작성 | JAMA 본지 Research Letter 규정(800단어, 초록 없음, 표시물 2개, 참고문헌 10개, AI 공개는 Acknowledgment, AI가 참고문헌 생성·형식화 금지)에 맞춘 영어판 새 문서 작성(본문 629단어), 그림 재작성, eMethods 부록 | 축약 방향 승인 |
+| 5. 독립 재분류 | 블라인드 재분류 시트 작성(23편, 순서 섞음, Claude 판정 숨김), 저자 판정과 비교(일치 21/23, κ 0.87), 불일치 2편 원문 선언 재확인, 원고 4곳 수정 | "독립적 검증" 표현이 과장이라고 지적; 23편 전부 Claude 판정을 보지 않고 직접 분류; 불일치 2편은 원문 재확인 후 미사용으로 합의 |
+| 9. 프리프린트 | 프리프린트 장단점과 서버(medRxiv, MetaArXiv) 비교 | 프리프린트 게시 결정 |
