@@ -1,4 +1,4 @@
-# Declining non-use declarations of generative AI in Frontiers articles: a serial cross-sectional analysis
+# Declining proportion of generative AI non-use declarations under a mandatory disclosure form: a serial cross-sectional analysis of Frontiers articles
 
 Dec 14, 2026 · @Someone
 
@@ -36,7 +36,7 @@ The largest decline occurred in the third quarter of 2026. Two articles declared
 
 ## Discussion
 
-Contrary to our expectation, in Frontiers journals, where every article must state whether AI was used, the proportion of non-use declarations fell from 92.6% to 68.1% over one year, and declared use more than quadrupled. Under a mandatory declaration, the number of authors disclosing AI use is rising quickly.
+Contrary to our expectation, in Frontiers journals, where every article must state whether AI was used, the proportion of non-use declarations fell from 92.6% to 68.1% over one year, and declared use more than quadrupled. Because Frontiers' quarterly output grew about 1.5-fold over the same period, however, the estimated number of articles declaring non-use actually increased (about 18,100 in the third quarter of 2025 and 21,100 in the third quarter of 2026). What declined was the proportion, not the number. Under a mandatory declaration, the number of authors disclosing AI use is rising quickly.
 
 We had expected that, if authors continued to declare non-use as AI use grew, the proportion of non-use declarations would remain stable or increase. This expectation was not supported, and these data provide no evidence that underreporting is increasing over time. Jarrett et al. interpreted Frontiers' non-use statements as formal artifacts of the submission form \[4\]. If non-use declarations were perfunctory responses that authors accept without reflection, the response distribution should change little while the form and wording remain the same. Yet within 2026, when the declaration wording did not change, non-use declarations fell from 86.9% in the first quarter to 68.1% in the fourth, a decline of about 19 percentage points. Because the publisher, form, and wording were all constant and only time changed, this shift appears to arise from the authors rather than from the form. It may reflect an actual increase in AI use or a reduced reluctance to disclose it; these data cannot distinguish the two. Either way, authors' answers are not bound solely to the form, a picture that differs from the interpretation of Jarrett et al. That the decline was larger in the third quarter of 2026 than immediately after the wording change in the first quarter also makes the change in wording an unlikely sole explanation.
 

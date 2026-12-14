@@ -1,4 +1,4 @@
-# Declining non-use declarations of generative AI in Frontiers articles
+# Declining proportion of generative AI non-use declarations under a mandatory disclosure form
 
 Research Letter project (2026-12). Serial cross-sectional meta-research on the "Generative AI statement" in Frontiers journals, 2025 Q3–2026 Q4.
 
