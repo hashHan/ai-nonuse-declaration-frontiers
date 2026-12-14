@@ -1,6 +1,6 @@
 # Declining proportion of generative AI non-use declarations under a mandatory disclosure form
 
-> **Data and code DOI:** https://doi.org/10.5281/zenodo.25186135
+> **Data and code DOI:** https://doi.org/10.5281/zenodo.25186134 (all versions)
 >
 > **Canonical version:** the MetaArXiv preprint, DOI: [to be added]. The `manuscript/` folder is a record of how the manuscript was written, not the version of record.
 
