@@ -1,0 +1,14 @@
+{
+  "title": "Data, code, and AI-use record for \"Declining proportion of generative AI non-use declarations under a mandatory disclosure form\"",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Han, Haeseong",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0004-4982-1886"
+    }
+  ],
+  "description": "Data, analysis code, and stepwise AI-use record for a serial cross-sectional meta-research study of generative AI declarations in Frontiers articles (2025 Q3 to 2026 Q4). Includes a random sample of 1,200 Frontiers articles with classification, the author's blinded reclassification of 23 uncertain articles, analysis code, and drafts of the manuscript kept as a record of how it was written. The canonical version of the paper is the MetaArXiv preprint.",
+  "license": "cc-by-4.0",
+  "keywords": ["generative AI", "disclosure", "research integrity", "meta-research", "Frontiers"]
+}
