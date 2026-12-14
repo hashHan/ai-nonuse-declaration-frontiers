@@ -1,0 +1,2076 @@
+PMID- 40741342
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250802
+IS  - 2001-0370 (Print)
+IS  - 2001-0370 (Electronic)
+IS  - 2001-0370 (Linking)
+VI  - 28
+DP  - 2025
+TI  - Leveraging MDS2 and SBOM data for LLM-assisted vulnerability analysis of medical 
+      devices.
+PG  - 267-280
+LID - 10.1016/j.csbj.2025.07.012 [doi]
+AB  - This study investigated the use of a semi-automated, Retrieval-Augmented 
+      Generation (RAG)-based multi-agent architecture to analyze security-relevant data 
+      and assemble specialized exploitation paths targeting medical devices. The input 
+      dataset comprised device-specific sources, namely, the Manufacturer Disclosure 
+      Statement for Medical Device Security (MDS2) documents and Software Bills of 
+      Materials (SBOMs), enriched with public vulnerability databases, including Common 
+      Vulnerabilities and Exposures (CVE), Known Exploited Vulnerabilities (KEV), and 
+      Metasploit exploit records. The objective was to assess whether a modular, Large 
+      Language Model (LLM)-driven agent system could autonomously correlate device 
+      metadata with known vulnerabilities and existing exploit information to support 
+      structured threat modeling. The architecture follows a static RAG design based on 
+      predefined prompts and fixed retrieval logic, without autonomous agent planning 
+      or dynamic query adaptation. The developed Vulnerability Intelligence for Threat 
+      Analysis in Medical Security (VITAMedSec) system operates under human-prompted 
+      supervision and successfully synthesizes actionable insights and exploitation 
+      paths without requiring manual step-by-step input during execution. Although 
+      technically coherent results were obtained under controlled conditions, 
+      real-world validation remains a critical avenue for future research. This study 
+      further discusses the dual-use implications of such an agent-based framework, its 
+      relevance to patient safety in medical device cybersecurity, and the broader 
+      applicability of the proposed architecture to other critical infrastructure 
+      sectors. These findings emphasize both the technical potential and ethical 
+      responsibility for applying semi-automated AI workflows in medical cybersecurity 
+      contexts.
+CI  - © 2025 The Author(s).
+FAU - Stein, Stefan
+AU  - Stein S
+AD  - Department of Computer Science and Media, Brandenburg University of Applied 
+      Sciences, Magdeburger Straße 50, Brandenburg an der Havel, 14770, Brandenburg, 
+      Germany.
+FAU - Pilgermann, Michael
+AU  - Pilgermann M
+AD  - Department of Computer Science and Media, Brandenburg University of Applied 
+      Sciences, Magdeburger Straße 50, Brandenburg an der Havel, 14770, Brandenburg, 
+      Germany.
+FAU - Weber, Simon
+AU  - Weber S
+AD  - Department of Computer Science, Heinrich-Heine-University Dusseldorf, 
+      Universitätsstraße 1, Düsseldorf, 40225, North Rhine-Westphalia, Germany.
+FAU - Sedlmayr, Martin
+AU  - Sedlmayr M
+AD  - Institute for Medical Informatics and Biometry, Dresden University of Technology, 
+      Fetscherstraße 74, Dresden, 01307, Saxony, Germany.
+LA  - eng
+PT  - Journal Article
+DEP - 20250717
+PL  - United States
+TA  - Comput Struct Biotechnol J
+JT  - Computational and structural biotechnology journal
+JID - 101585369
+PMC - PMC12309023
+OTO - NOTNLM
+OT  - Cyber security
+OT  - IT security
+OT  - Large Language Model (LLM)
+OT  - MDS2
+OT  - Manufacturer disclosure statement for medical device security
+OT  - Medical cyber-physical systems
+OT  - Medical device
+OT  - Medical information system
+OT  - Operational technology (OT) security
+OT  - Vulnerabilities
+COIS- The authors declare no competing interests.
+EDAT- 2025/07/31 12:11
+MHDA- 2025/07/31 12:12
+PMCR- 2025/07/17
+CRDT- 2025/07/31 05:38
+PHST- 2025/04/30 00:00 [received]
+PHST- 2025/07/08 00:00 [revised]
+PHST- 2025/07/11 00:00 [accepted]
+PHST- 2025/07/31 12:12 [medline]
+PHST- 2025/07/31 12:11 [pubmed]
+PHST- 2025/07/31 05:38 [entrez]
+PHST- 2025/07/17 00:00 [pmc-release]
+AID - S2001-0370(25)00278-8 [pii]
+AID - 10.1016/j.csbj.2025.07.012 [doi]
+PST - epublish
+SO  - Comput Struct Biotechnol J. 2025 Jul 17;28:267-280. doi: 
+      10.1016/j.csbj.2025.07.012. eCollection 2025.
+
+PMID- 39211885
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20250721
+DP  - 2024 Jul 25
+TI  - The TRIPOD-LLM Statement: A Targeted Guideline For Reporting Large Language 
+      Models Use.
+LID - 2024.07.24.24310930 [pii]
+LID - 10.1101/2024.07.24.24310930 [doi]
+AB  - Large Language Models (LLMs) are rapidly being adopted in healthcare, 
+      necessitating standardized reporting guidelines. We present TRIPOD-LLM, an 
+      extension of the TRIPOD+AI statement, addressing the unique challenges of LLMs in 
+      biomedical applications. TRIPOD-LLM provides a comprehensive checklist of 19 main 
+      items and 50 subitems, covering key aspects from title to discussion. The 
+      guidelines introduce a modular format accommodating various LLM research designs 
+      and tasks, with 14 main items and 32 subitems applicable across all categories. 
+      Developed through an expedited Delphi process and expert consensus, TRIPOD-LLM 
+      emphasizes transparency, human oversight, and task-specific performance 
+      reporting. We also introduce an interactive website ( 
+      https://tripod-llm.vercel.app/ ) facilitating easy guideline completion and PDF 
+      generation for submission. As a living document, TRIPOD-LLM will evolve with the 
+      field, aiming to enhance the quality, reproducibility, and clinical applicability 
+      of LLM research in healthcare through comprehensive reporting. COI: DSB: 
+      Editorial, unrelated to this work: Associate Editor of Radiation Oncology, 
+      HemOnc.org (no financial compensation); Research funding, unrelated to this work: 
+      American Association for Cancer Research; Advisory and consulting, unrelated to 
+      this work: MercurialAI. DDF: Editorial, unrelated to this work: Associate Editor 
+      of JAMIA, Editorial Board of Scientific Data, Nature; Funding, unrelated to this 
+      work: the intramural research program at the U.S. National Library of Medicine, 
+      National Institutes of Health. JWG: Editorial, unrelated to this work: Editorial 
+      Board of Radiology: Artificial Intelligence, British Journal of Radiology AI 
+      journal and NEJM AI. All other authors declare no conflicts of interest.
+FAU - Gallifant, Jack
+AU  - Gallifant J
+AUID- ORCID: 0000-0003-1306-2334
+FAU - Afshar, Majid
+AU  - Afshar M
+FAU - Ameen, Saleem
+AU  - Ameen S
+FAU - Aphinyanaphongs, Yindalon
+AU  - Aphinyanaphongs Y
+FAU - Chen, Shan
+AU  - Chen S
+FAU - Cacciamani, Giovanni
+AU  - Cacciamani G
+FAU - Demner-Fushman, Dina
+AU  - Demner-Fushman D
+FAU - Dligach, Dmitriy
+AU  - Dligach D
+FAU - Daneshjou, Roxana
+AU  - Daneshjou R
+FAU - Fernandes, Chrystinne
+AU  - Fernandes C
+FAU - Hansen, Lasse Hyldig
+AU  - Hansen LH
+FAU - Landman, Adam
+AU  - Landman A
+FAU - Lehmann, Lisa
+AU  - Lehmann L
+FAU - McCoy, Liam G
+AU  - McCoy LG
+FAU - Miller, Timothy
+AU  - Miller T
+FAU - Moreno, Amy
+AU  - Moreno A
+FAU - Munch, Nikolaj
+AU  - Munch N
+FAU - Restrepo, David
+AU  - Restrepo D
+FAU - Savova, Guergana
+AU  - Savova G
+FAU - Umeton, Renato
+AU  - Umeton R
+FAU - Gichoya, Judy Wawira
+AU  - Gichoya JW
+FAU - Collins, Gary S
+AU  - Collins GS
+FAU - Moons, Karel G M
+AU  - Moons KGM
+FAU - Celi, Leo A
+AU  - Celi LA
+FAU - Bitterman, Danielle S
+AU  - Bitterman DS
+LA  - eng
+GR  - 27294/CRUK_/Cancer Research UK/United Kingdom
+GR  - K01 DE030524/DE/NIDCR NIH HHS/United States
+PT  - Journal Article
+PT  - Preprint
+DEP - 20240725
+PL  - United States
+TA  - medRxiv
+JT  - medRxiv : the preprint server for health sciences
+JID - 101767986
+UIN - Nat Med. 2025 Jan;31(1):60-69. doi: 10.1038/s41591-024-03425-5. PMID: 39779929
+PMC - PMC11361247
+EDAT- 2024/08/31 09:47
+MHDA- 2024/08/31 09:48
+PMCR- 2024/08/29
+CRDT- 2024/08/30 04:30
+PHST- 2024/08/31 09:48 [medline]
+PHST- 2024/08/31 09:47 [pubmed]
+PHST- 2024/08/30 04:30 [entrez]
+PHST- 2024/08/29 00:00 [pmc-release]
+AID - 2024.07.24.24310930 [pii]
+AID - 10.1101/2024.07.24.24310930 [doi]
+PST - epublish
+SO  - medRxiv [Preprint]. 2024 Jul 25:2024.07.24.24310930. doi: 
+      10.1101/2024.07.24.24310930.
+
+PMID- 40675866
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20251004
+LR  - 20251004
+IS  - 1878-4046 (Electronic)
+IS  - 1076-6332 (Linking)
+VI  - 32
+IP  - 10
+DP  - 2025 Oct
+TI  - Documenting Disclosure: Limited Reporting of Generative AI Usage in Radiology 
+      Research Manuscripts.
+PG  - 5686-5692
+LID - S1076-6332(25)00637-3 [pii]
+LID - 10.1016/j.acra.2025.06.057 [doi]
+AB  - RATIONALE AND OBJECTIVES: Large language models (LLMs) show promise in radiology 
+      through various clinical applications as well as in assisting with research 
+      manuscript development. Recent studies show 52.6% of medical researchers use LLMs 
+      in manuscript development, with non-medical researchers showing similar rates. 
+      Given concerns about hallucinations, bias, etc., many publishers now require 
+      disclosure of LLM use. While most medical imaging journals have LLM policies as 
+      of 2025, the actual disclosure rates for LLM usage remain unknown. Our study 
+      examines trends in LLM disclosure by analyzing 1998 radiology publications for 
+      LLM disclosures. MATERIALS AND METHODS: A bibliometric analysis of nine radiology 
+      journals with LLM use disclosure requirements was performed. The study included 
+      primary investigations and secondary research while excluding short-form 
+      publications. The LLM disclosure rate was calculated overall. Logistic regression 
+      assessed temporal trends in disclosure rates, while a linear mixed effects model 
+      evaluated the relationship between disclosure status and peer review duration. 
+      Chi-square analysis examined associations between manuscript type and disclosure 
+      rates. RESULTS: Of 1998 manuscripts, 34 (1.7%) declared LLM use. Most disclosures 
+      involved ChatGPT (32, 94.1%), primarily for readability/grammar purposes (33, 
+      97.1%). The majority of manuscripts disclosing LLM use originated from 
+      institutions in non-English speaking countries (22, 64.7%). No significant 
+      increase in disclosure rates over time was observed (OR: 1.06 [95% CI: 0.98, 
+      1.16], p=0.15), and no relationship with peer review duration (coefficient: 
+      -4.85, SE=11.25, p=0.67) was found. Secondary research manuscripts disclosed LLM 
+      use more frequently (3.9% vs. 1.3%, p<0.001) with a small effect size (Cramer's 
+      V: 0.08 [0.04, 1.00]). CONCLUSION: Our findings demonstrate remarkably low 
+      disclosure rates in radiology manuscripts despite surveys indicating significant 
+      LLM adoption among researchers. This discrepancy may result from true non-use, 
+      fear of stigma, perceived advantages of undisclosed use, disagreement with 
+      disclosure requirements for minor editing, or policy unawareness, among other 
+      reasons. These findings suggest a need for more accepting research environments 
+      that recognize legitimate LLM benefits while developing nuanced disclosure 
+      policies addressing risks.
+CI  - Copyright © 2025 The Association of University Radiologists. Published by 
+      Elsevier Inc. All rights reserved.
+FAU - Jonah Barrett, D
+AU  - Jonah Barrett D
+AD  - School of Medicine, University of Alabama at Birmingham, Birmingham, Alabama 
+      (D.J.B., R.H., J.D.P.); Department of Radiology, University of Alabama at 
+      Birmingham, Birmingham, Alabama (D.J.B., R.H., J.D.P.). Electronic address: 
+      djbarr55@uab.edu.
+FAU - Heng, Richard
+AU  - Heng R
+AD  - School of Medicine, University of Alabama at Birmingham, Birmingham, Alabama 
+      (D.J.B., R.H., J.D.P.); Department of Radiology, University of Alabama at 
+      Birmingham, Birmingham, Alabama (D.J.B., R.H., J.D.P.).
+FAU - Perchik, Jordan D
+AU  - Perchik JD
+AD  - School of Medicine, University of Alabama at Birmingham, Birmingham, Alabama 
+      (D.J.B., R.H., J.D.P.); Department of Radiology, University of Alabama at 
+      Birmingham, Birmingham, Alabama (D.J.B., R.H., J.D.P.).
+LA  - eng
+PT  - Journal Article
+DEP - 20250717
+PL  - United States
+TA  - Acad Radiol
+JT  - Academic radiology
+JID - 9440159
+SB  - IM
+MH  - *Disclosure/statistics & numerical data
+MH  - *Radiology
+MH  - *Artificial Intelligence
+MH  - *Periodicals as Topic/statistics & numerical data
+MH  - Bibliometrics
+MH  - Humans
+MH  - *Biomedical Research
+MH  - *Documentation
+OTO - NOTNLM
+OT  - Generative artificial intelligence
+OT  - Large language models
+OT  - Research disclosure
+COIS- Declaration of Competing Interest The authors declare that they have no known 
+      competing financial interests or personal relationships that could have appeared 
+      to influence the work reported in this paper.
+EDAT- 2025/07/18 01:41
+MHDA- 2025/10/05 00:33
+CRDT- 2025/07/17 21:57
+PHST- 2025/06/11 00:00 [received]
+PHST- 2025/06/29 00:00 [revised]
+PHST- 2025/06/30 00:00 [accepted]
+PHST- 2025/10/05 00:33 [medline]
+PHST- 2025/07/18 01:41 [pubmed]
+PHST- 2025/07/17 21:57 [entrez]
+AID - S1076-6332(25)00637-3 [pii]
+AID - 10.1016/j.acra.2025.06.057 [doi]
+PST - ppublish
+SO  - Acad Radiol. 2025 Oct;32(10):5686-5692. doi: 10.1016/j.acra.2025.06.057. Epub 
+      2025 Jul 17.
+
+PMID- 41291640
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20260626
+LR  - 20260628
+IS  - 1472-6939 (Electronic)
+IS  - 1472-6939 (Linking)
+VI  - 26
+IP  - 1
+DP  - 2025 Nov 25
+TI  - The missing disclosure: is generative AI use in bioethics scholarship going 
+      largely unreported?
+PG  - 180
+LID - 10.1186/s12910-025-01349-4 [doi]
+LID - 180
+AB  - INTRODUCTION: Although much has been written about how generative artificial 
+      intelligence (GenAI) may affect bioethics, there is limited research on its use 
+      in bioethics scholarship. The objectives of our study are (i) to assess the 
+      extent to which GenAI is being used in the production of bioethics scholarship 
+      and (ii) to analyze how such utilization is described when disclosed. METHODS: 20 
+      bioethics journals were selected based on Google Scholar’s 2024 H5-index 
+      rankings. All publications from these journals’ 2024 volumes were reviewed for 
+      disclosure of GenAI use. In parallel, we examined each journal’s and publisher’s 
+      stated policies regarding GenAI-generated content, classifying them as permissive 
+      or prohibitive. The frequency and contextual framing of GenAI-utilization 
+      acknowledgements were analyzed. RESULTS: Of 1,808 publications, only 12 articles 
+      across five journals included a reference to GenAI use or non-use. Among the 12 
+      mentions, nine disclosed GenAI utilization, while three stated non-utilization. 
+      The nine utilization acknowledgments appeared in different sections of the 
+      papers, with ChatGPT being the most frequently cited GenAI model and “tool” the 
+      most commonly used descriptor. CONCLUSION: Drawing on wider research trends, a 
+      disclosure rate of at least 10% was expected; however, the observed rate was 
+      under 1% and may reflect limited uptake, underreporting, or both. This finding 
+      raises important questions about transparency, methodological reporting 
+      standards, and the evolving norms of scholarly practice within the field of 
+      bioethics. We recommend clearer standards for when, how, and where GenAI use 
+      should be disclosed.
+FAU - Bobier, Christopher
+AU  - Bobier C
+AD  - Central Michigan University College of Medicine, Mt. Pleasant, MI, United States 
+      of America. bobie1c@cmich.edu.
+FAU - Rodger, Daniel
+AU  - Rodger D
+AD  - London South Bank University, London, United Kingdom.
+FAU - Gillham, Alex
+AU  - Gillham A
+AD  - St. Bonaventure University, St. Bonaventure, NY, United States of America.
+FAU - Dutta, Priya
+AU  - Dutta P
+AD  - Central Michigan University College of Medicine, Mt. Pleasant, MI, United States 
+      of America.
+FAU - Merlocco, Anthony
+AU  - Merlocco A
+AD  - University of Tennessee Health Science Center, Memphis, TN, United States of 
+      America.
+LA  - eng
+PT  - Journal Article
+DEP - 20251125
+PL  - England
+TA  - BMC Med Ethics
+JT  - BMC medical ethics
+JID - 101088680
+SB  - IM
+MH  - *Generative Artificial Intelligence
+MH  - Humans
+MH  - *Bioethics
+MH  - Periodicals as Topic
+MH  - *Disclosure
+PMC - PMC12751354
+COIS- Declarations. Ethics approval and consent to participate: Not applicable. Consent 
+      for publication: Not applicable. Competing interests: The authors declare no 
+      competing interests.
+EDAT- 2025/11/26 06:29
+MHDA- 2026/06/27 00:56
+PMCR- 2025/11/25
+CRDT- 2025/11/26 00:07
+PHST- 2025/08/07 00:00 [received]
+PHST- 2025/11/18 00:00 [accepted]
+PHST- 2026/06/27 00:56 [medline]
+PHST- 2025/11/26 06:29 [pubmed]
+PHST- 2025/11/26 00:07 [entrez]
+PHST- 2025/11/25 00:00 [pmc-release]
+AID - 10.1186/s12910-025-01349-4 [pii]
+AID - 1349 [pii]
+AID - 10.1186/s12910-025-01349-4 [doi]
+PST - epublish
+SO  - BMC Med Ethics. 2025 Nov 25;26(1):180. doi: 10.1186/s12910-025-01349-4.
+
+PMID- 40899549
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250903
+LR  - 20250903
+IS  - 1879-8365 (Electronic)
+IS  - 0926-9630 (Linking)
+VI  - 331
+DP  - 2025 Sep 3
+TI  - Systematic Evaluation of Manufacturer Disclosure Statements for Medical Device 
+      Security (MDS2) to Strengthen Hospital OT Security Measures - Lessons Learned.
+PG  - 256-264
+LID - 10.3233/SHTI251404 [doi]
+AB  - INTRODUCTION: The growing number of connected medical devices in hospitals poses 
+      serious operational technology (OT) security challenges. Effective 
+      countermeasures require a structured analysis of the communication interfaces and 
+      security configurations of individual devices. STATE OF THE ART: Although 
+      Manufacturer Disclosure Statements for Medical Device Security (MDS2, Version 
+      2019) offer relevant information, they are rarely integrated into cybersecurity 
+      workflows. Existing studies are limited in scope and lack scalable methodologies 
+      for systematic evaluation. CONCEPT: This study analyzed 209 MDS2 documents and 
+      161 security white papers to extract structured information on ports, protocols, 
+      and protective measures. Over 52,000 question-answer pairs were converted into a 
+      machine-readable format using customized parsing and validation routines. The aim 
+      was to establish whether this dataset could inform risk assessments and future 
+      applications involving Large Language Models (LLMs). IMPLEMENTATION: The analysis 
+      revealed 367 distinct ports, including common protocols such as HTTPS (443), 
+      DICOM (104), and RDP (3389), as well as vendor-specific proprietary ports. 
+      Approximately 40% of the devices used over 20 ports, indicating a broad attack 
+      surface. OCR errors and inconsistent formatting required manual corrections. A 
+      consolidated dataset was developed to support clustering, comparison across 
+      vendors and versions, and preparation for downstream LLM use, particularly via 
+      structured SBOM and configuration data. LESSONS LEARNED: Although no model 
+      training was conducted, the structured dataset can support AI-based OT security 
+      workflows. The findings highlight the critical need for up-to-date, 
+      machine-readable manufacturer data in standardized formats and schemas. Such 
+      information could greatly enhance the automation, comparability, and scalability 
+      of hospital cybersecurity measures.
+FAU - Stein, Stefan
+AU  - Stein S
+AD  - Department of Computer Science and Media, Brandenburg University of Applied 
+      Sciences, Brandenburg an der Havel, Germany.
+FAU - Pilgermann, Michael
+AU  - Pilgermann M
+AD  - Department of Computer Science and Media, Brandenburg University of Applied 
+      Sciences, Brandenburg an der Havel, Germany.
+FAU - Sedlmayr, Martin
+AU  - Sedlmayr M
+AD  - Institute for Medical Informatics and Biometry, Dresden University of Technology, 
+      Dresden, Germany.
+LA  - eng
+PT  - Journal Article
+PL  - Netherlands
+TA  - Stud Health Technol Inform
+JT  - Studies in health technology and informatics
+JID - 9214582
+SB  - IM
+MH  - *Computer Security/standards
+MH  - *Disclosure/standards
+MH  - Humans
+MH  - *Equipment and Supplies/standards
+OTO - NOTNLM
+OT  - Algorithms
+OT  - Computer Security
+OT  - Disaster Planning
+OT  - Disclosure
+OT  - Equipment and Supplies
+OT  - Large Language Models
+OT  - Risk Assessment
+EDAT- 2025/09/03 11:16
+MHDA- 2025/09/03 18:35
+CRDT- 2025/09/03 07:13
+PHST- 2025/09/03 18:35 [medline]
+PHST- 2025/09/03 11:16 [pubmed]
+PHST- 2025/09/03 07:13 [entrez]
+AID - SHTI251404 [pii]
+AID - 10.3233/SHTI251404 [doi]
+PST - ppublish
+SO  - Stud Health Technol Inform. 2025 Sep 3;331:256-264. doi: 10.3233/SHTI251404.
+
+PMID- 40052358
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250511
+LR  - 20250511
+IS  - 2045-7634 (Electronic)
+IS  - 2045-7634 (Linking)
+VI  - 14
+IP  - 5
+DP  - 2025 Mar
+TI  - Integrated Analysis to Reveal Heterogeneity of Tumor-Associated Neutrophils in 
+      Glioma.
+PG  - e70745
+LID - 10.1002/cam4.70745 [doi]
+LID - e70745
+AB  - BACKGROUND: Glioma, characterized by its cellular and molecular heterogeneity, 
+      presents formidable challenges in treatment strategy and prognostic assessment. 
+      The tumor microenvironment (TME) profoundly influences tumor behavior and 
+      treatment response, with tumor-associated neutrophils (TANs) playing a complex 
+      but understudied role. This study aimed to investigate the heterogeneity and role 
+      of TANs in glioma and to develop a prognostic model. METHODS: Analysis of 
+      scRNA-seq data identified cellular subpopulations and differentially expressed 
+      neutrophil-related genes (DE-NRGs). Bulk RNA-seq was obtained from four 
+      independent datasets. Molecular subtypes of glioma samples were determined by 
+      consensus clustering. WGCNA was conducted to elucidate the association between 
+      gene modules and subtypes. We developed a risk score model. Expression of 
+      selected genes was confirmed using immunohistochemistry (IHC). In vitro 
+      experiments were also performed for functional verification, including CCK8, EdU, 
+      Transwell, and TUNEL assays. RESULTS: A total of 108 DE-NRGs for TANs were 
+      identified based on scRNA-seq data. Two molecular subtypes were characterized, 
+      showing significant differences in prognosis and clinical features. 
+      Immune-related analyses demonstrated varied immunological characteristics between 
+      subtypes. The risk score model was constructed with 7 genes, including AEBP1, 
+      CAVIN1, DCTD, DEPP1, DUSP6, FKBP9, and UGCG. It showed significant prognostic 
+      value and was validated across three external datasets. The mutation landscape 
+      highlighted higher IDH mutation prevalence in low-risk groups. Drug sensitivity 
+      analysis indicated TMZ resistance in high-risk groups. In vitro experiments 
+      showed that UGCG could promote glioma cell proliferation, migration, and 
+      invasion, while decreasing apoptosis. CONCLUSION: This study explored the 
+      heterogeneity of TANs and developed a prognostic model, providing insights for 
+      prognostic prediction and guiding personalized treatment strategies in glioma. 
+      Declaration of Generative AI in Scientific Writing: The authors declare nonuse of 
+      generative AI and AI-assisted technologies in the writing process.
+CI  - © 2025 The Author(s). Cancer Medicine published by John Wiley & Sons Ltd.
+FAU - Wang, Wen
+AU  - Wang W
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - Li, Junsheng
+AU  - Li J
+AUID- ORCID: 0000-0001-5099-9834
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - He, Qiheng
+AU  - He Q
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - Liu, Chenglong
+AU  - Liu C
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - Wang, Siyu
+AU  - Wang S
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+FAU - Zheng, Zhiyao
+AU  - Zheng Z
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - Zhang, Bojian
+AU  - Zhang B
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - Mou, Siqi
+AU  - Mou S
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - Sun, Wei
+AU  - Sun W
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+FAU - Zhao, Jizong
+AU  - Zhao J
+AUID- ORCID: 0000-0001-7304-0255
+AD  - Department of Neurosurgery, Beijing Tiantan Hospital, Capital Medical University, 
+      Beijing, China.
+AD  - China National Clinical Research Center for Neurological Diseases, Beijing, 
+      China.
+LA  - eng
+GR  - 82102757/National Natural Science Foundation of China/
+PT  - Journal Article
+PL  - United States
+TA  - Cancer Med
+JT  - Cancer medicine
+JID - 101595310
+RN  - 0 (Biomarkers, Tumor)
+SB  - IM
+MH  - Humans
+MH  - *Glioma/genetics/pathology/immunology/mortality
+MH  - *Neutrophils/immunology/metabolism/pathology
+MH  - Tumor Microenvironment/immunology/genetics
+MH  - *Brain Neoplasms/genetics/pathology/immunology/mortality
+MH  - Prognosis
+MH  - Gene Expression Regulation, Neoplastic
+MH  - *Biomarkers, Tumor/genetics
+MH  - Female
+MH  - Male
+MH  - Gene Expression Profiling
+PMC - PMC11886415
+OTO - NOTNLM
+OT  - biomarker
+OT  - glioma
+OT  - introduction
+OT  - prognosis
+OT  - scRNA‐seq
+OT  - tumor‐associated neutrophil
+COIS- The authors declare no conflicts of interest.
+EDAT- 2025/03/07 06:21
+MHDA- 2025/03/07 06:22
+PMCR- 2025/03/07
+CRDT- 2025/03/07 05:33
+PHST- 2025/01/20 00:00 [revised]
+PHST- 2024/11/29 00:00 [received]
+PHST- 2025/02/26 00:00 [accepted]
+PHST- 2025/03/07 06:22 [medline]
+PHST- 2025/03/07 06:21 [pubmed]
+PHST- 2025/03/07 05:33 [entrez]
+PHST- 2025/03/07 00:00 [pmc-release]
+AID - CAM470745 [pii]
+AID - 10.1002/cam4.70745 [doi]
+PST - ppublish
+SO  - Cancer Med. 2025 Mar;14(5):e70745. doi: 10.1002/cam4.70745.
+
+PMID- 42847513
+OWN - NLM
+STAT- Publisher
+LR  - 20261008
+IS  - 1466-187X (Electronic)
+IS  - 0142-159X (Linking)
+DP  - 2026 Oct 8
+TI  - Use of generative Artificial Intelligence tools in medical student research 
+      projects: An activity system analysis.
+PG  - 1-12
+LID - 10.1080/0142159X.2026.2743049 [doi]
+AB  - INTRODUCTION: Little is known about how medical students use generative AI in 
+      research training or how supervisors respond. Using Cultural-Historical Activity 
+      Theory (CHAT), this study aimed to characterise how generative AI is reshaping 
+      the activity of learning to do research within a mandatory medical student 
+      research project, and to identify the contradictions driving that change. 
+      METHODS: AI-use declarations submitted as assessed coursework by two consecutive 
+      student cohorts (2024 to 2025; n = 533), and semi-structured interviews with 
+      research supervisors (n = 10) at an Australian medical school, were coded 
+      inductively by an independent analyst. Themes were mapped onto CHAT elements and 
+      examined for contradictions. RESULTS: Reported AI non-use fell from 44% to 19% 
+      between cohorts, a difference not explained by project type, enrolment or 
+      location. Verification of AI output was the most prominent practice in both 
+      cohorts, treated as the condition of AI use. Efficiency was the most consistently 
+      stated rationale for AI use, often alongside reports that output was unreliable. 
+      Prompt refinement emerged as a competence acquired informally but dependent on 
+      disciplinary knowledge. Most supervisors felt unprepared, not only to use the 
+      tools but to judge when student use was legitimate, and the two most confident 
+      had funded that competence themselves. The primary contradiction lay within the 
+      object-motive: the written report, historically a workable proxy for research 
+      capability, no longer reliably evidences it. DISCUSSION: Students generated norms 
+      for AI use that lacked institutional standing and were invisible to supervisors, 
+      while the programme, responding to student AI use rather than those norms, began 
+      remodelling how capability is evidenced, including through oral assessment. 
+      Connecting these two processes is the central curricular task, requiring 
+      discipline-based AI literacy, forums in which student practice and the rationale 
+      for assessment changes are shared, equitable supervisor development, and 
+      assessment of reasoning over text production.
+FAU - Hart, Joanne
+AU  - Hart J
+AD  - Faculty of Medicine and Health, University of Sydney, Australia.
+FAU - Makki, Ali
+AU  - Makki A
+AD  - Sydney Pharmacy School, Faculty of Medicine and Health, University of Sydney, 
+      Australia.
+FAU - Charles, Kellie
+AU  - Charles K
+AD  - Sydney Pharmacy School, Faculty of Medicine and Health, University of Sydney, 
+      Australia.
+LA  - eng
+PT  - Journal Article
+DEP - 20261008
+PL  - England
+TA  - Med Teach
+JT  - Medical teacher
+JID - 7909593
+SB  - IM
+OTO - NOTNLM
+OT  - Generative artificial intelligence
+OT  - activity theory
+OT  - medical education
+OT  - qualitative research
+OT  - research training
+EDAT- 2026/10/08 17:35
+MHDA- 2026/10/08 17:35
+CRDT- 2026/10/08 15:19
+PHST- 2026/10/08 17:35 [medline]
+PHST- 2026/10/08 17:35 [pubmed]
+PHST- 2026/10/08 15:19 [entrez]
+AID - 10.1080/0142159X.2026.2743049 [doi]
+PST - aheadofprint
+SO  - Med Teach. 2026 Oct 8:1-12. doi: 10.1080/0142159X.2026.2743049.
+
+PMID- 40514050
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20250613
+LR  - 20260806
+IS  - 2755-9734 (Electronic)
+IS  - 2755-9734 (Linking)
+VI  - 28
+IP  - 1
+DP  - 2025 Jun 12
+TI  - Role of large language models in mental health research: an international survey 
+      of researchers' practices and perspectives.
+LID - 10.1136/bmjment-2025-301787 [doi]
+LID - e301787
+AB  - BACKGROUND: Large language models (LLMs) offer significant potential to 
+      streamline research workflows and enhance productivity. However, limited data 
+      exist on the extent of their adoption within the mental health research 
+      community. OBJECTIVE: We examined how LLMs are being used in mental health 
+      research, the types of tasks they support, barriers to their adoption and broader 
+      attitudes towards their integration. METHODS: 714 mental health researchers from 
+      42 countries and various career stages (from PhD student, to early career 
+      researcher, to Professor) completed a survey assessing LLM-related practices and 
+      perspectives. FINDINGS: 496 (69.5%) reported using LLMs to assist with research, 
+      with 94% indicating use of ChatGPT. The most common applications were for 
+      proofreading written work (69%) and refining or generating code (49%). LLM use 
+      was more prevalent among early career researchers. Common challenges reported by 
+      users included inaccurate responses (78%), ethical concerns (48%) and biased 
+      outputs (27%). However, many users indicated that LLMs improved efficiency (73%) 
+      and output quality (44%). Reasons for non-use were concerns with ethical issues 
+      (53%) and accuracy of outputs (50%). Most agreed that they wanted more training 
+      on responsible use (77%), that researchers should be required to disclose use of 
+      LLMs in manuscripts (79%) and that they were concerned about LLMs affecting how 
+      their work is evaluated (60%). CONCLUSION: While LLM use is widespread in mental 
+      health research, key barriers and implementation challenges remain. CLINICAL 
+      IMPLICATIONS: LLMs may streamline mental health research processes, but clear 
+      guidelines are needed to support their ethical and transparent use across the 
+      research lifecycle.
+CI  - © Author(s) (or their employer(s)) 2025. Re-use permitted under CC BY. Published 
+      by BMJ Group.
+FAU - Linardon, Jake
+AU  - Linardon J
+AUID- ORCID: 0000-0003-4475-7139
+AD  - SEED Lifespan Strategic Research Centre, School of Psychology, Faculty of Health, 
+      Deakin University, Geelong, Victoria, Australia jake.linardon@deakin.edu.au.
+FAU - Messer, Mariel
+AU  - Messer M
+AUID- ORCID: 0000-0002-7186-7264
+AD  - SEED Lifespan Strategic Research Centre, School of Psychology, Faculty of Health, 
+      Deakin University, Geelong, Victoria, Australia.
+FAU - Anderson, Cleo
+AU  - Anderson C
+AUID- ORCID: 0000-0002-1203-5492
+AD  - SEED Lifespan Strategic Research Centre, School of Psychology, Faculty of Health, 
+      Deakin University, Geelong, Victoria, Australia.
+FAU - Liu, Claudia
+AU  - Liu C
+AUID- ORCID: 0000-0003-1359-2394
+AD  - SEED Lifespan Strategic Research Centre, School of Psychology, Faculty of Health, 
+      Deakin University, Geelong, Victoria, Australia.
+FAU - McClure, Zoe
+AU  - McClure Z
+AUID- ORCID: 0000-0003-3926-8058
+AD  - SEED Lifespan Strategic Research Centre, School of Psychology, Faculty of Health, 
+      Deakin University, Geelong, Victoria, Australia.
+FAU - Jarman, Hannah K
+AU  - Jarman HK
+AUID- ORCID: 0000-0001-8225-4511
+AD  - SEED Lifespan Strategic Research Centre, School of Psychology, Faculty of Health, 
+      Deakin University, Geelong, Victoria, Australia.
+FAU - Goldberg, Simon B
+AU  - Goldberg SB
+AUID- ORCID: 0000-0002-6888-0126
+AD  - Department of Counselling Psychology, University of Wisconsin, Madison, 
+      Wisconsin, USA.
+AD  - Center for Healthy Minds, University of Wisconsin, Madison, Wisconsin, USA.
+FAU - Torous, John
+AU  - Torous J
+AUID- ORCID: 0000-0002-5362-7937
+AD  - Division of Digital Psychiatry, Department of Psychiatry, Beth Israel Deaconess 
+      Medical Center, Harvard Medical School, Boston, Massachusetts, USA.
+LA  - eng
+GR  - K23 AT010879/AT/NCCIH NIH HHS/United States
+GR  - R24 AT012845/AT/NCCIH NIH HHS/United States
+PT  - Journal Article
+DEP - 20250612
+PL  - England
+TA  - BMJ Ment Health
+JT  - BMJ mental health
+JID - 9918521385306676
+SB  - IM
+MH  - Humans
+MH  - *Research Personnel
+MH  - *Mental Health
+MH  - *Language
+MH  - Surveys and Questionnaires
+MH  - *Biomedical Research/methods
+MH  - Female
+MH  - Male
+MH  - Large Language Models
+PMC - PMC12164621
+OTO - NOTNLM
+OT  - cross-sectional studies
+OT  - machine learning
+OT  - psychiatry
+COIS- Competing interests: None declared.
+EDAT- 2025/06/14 16:45
+MHDA- 2025/06/14 16:46
+PMCR- 2025/06/12
+CRDT- 2025/06/13 20:43
+PHST- 2025/05/09 00:00 [received]
+PHST- 2025/06/03 00:00 [accepted]
+PHST- 2025/06/14 16:46 [medline]
+PHST- 2025/06/14 16:45 [pubmed]
+PHST- 2025/06/13 20:43 [entrez]
+PHST- 2025/06/12 00:00 [pmc-release]
+AID - bmjment-2025-301787 [pii]
+AID - 10.1136/bmjment-2025-301787 [doi]
+PST - epublish
+SO  - BMJ Ment Health. 2025 Jun 12;28(1):e301787. doi: 10.1136/bmjment-2025-301787.
+
+PMID- 41800434
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20260710
+LR  - 20260813
+IS  - 2212-277X (Electronic)
+IS  - 2212-2761 (Print)
+IS  - 2212-2761 (Linking)
+VI  - 15
+IP  - 1
+DP  - 2026
+TI  - The Presence and Nature of AI-Use Disclosure Statements in Medical Education 
+      Journals: A Bibliometric Study.
+PG  - 212-225
+LID - 10.5334/pme.2431 [doi]
+AB  - BACKGROUND: As AI use becomes more common in research, disclosure policies have 
+      emerged to ensure transparency and appropriateness. However, database research in 
+      other fields suggests that disclosure may lag behind AI use. Medical education 
+      journal editors report that submitted manuscripts rarely include AI-use 
+      disclosures, and they perceive a lack of clarity regarding when and how AI use 
+      should be disclosed. However, we lack objective evidence regarding the incidence 
+      and nature of AI-use disclosure in medical education. METHODS: Using bibliometric 
+      methods, we searched a database of 24 leading medical education journals for 
+      articles published between January and July 2025 (n = 2,762 articles). Screening 
+      with Covidence software excluded 716 non-empirical and/or non-English language 
+      articles. The remainder (n = 2,046) were examined for the presence of AI-use 
+      disclosures, which were content-analyzed. RESULTS: 2.5% of empirical articles (n 
+      = 51) had an AI disclosure statement. BMC Medical Education contained the most 
+      disclosures (24), followed by Medical Teacher (7) and Journal of Surgical 
+      Education (4). Forty-two articles were authored in non-native English-speaking 
+      countries, and 69.4% of all first authors had begun publishing in the past 
+      decade. Disclosures averaged 43 words and described use superficially: most 
+      commonly "editing" and "translation". Of 18 named tools, ChatGPT was most common. 
+      Most disclosures explicitly attested to author responsibility for AI-produced 
+      material. Disclosures usually appeared in acknowledgements; those located in 
+      methods lacked responsibility attestation. Negative disclosures attesting that AI 
+      was not used were also present. DISCUSSION: AI-use disclosures in medical 
+      education journals are rare and appear mostly in work from non-native 
+      English-speaking regions of the world. A shared disclosure practice is evident: 
+      name the tool and affirm author responsibility, but describe use superficially. 
+      This suggests a practice of "safe" disclosure that may be more performative than 
+      informative, therefore failing to satisfy the goal of ensuring transparent and 
+      ethical AI use in research.
+CI  - Copyright: © 2026 The Author(s).
+FAU - Ans, Muhammad
+AU  - Ans M
+AUID- ORCID: 0009-0008-5354-004X
+AD  - Schulich School of Medicine & Dentistry, Western University, CA.
+FAU - Maggio, Lauren A
+AU  - Maggio LA
+AUID- ORCID: 0000-0002-2997-6133
+AD  - Department of Medical Education, University of Illinois Chicago, US.
+FAU - Algodi, Hamzah
+AU  - Algodi H
+AUID- ORCID: 0009-0007-6831-8743
+AD  - Schulich School of Medicine & Dentistry, Western University, CA.
+FAU - Costello, Joe A
+AU  - Costello JA
+AUID- ORCID: 0000-0002-0412-6562
+AD  - Department of Medical Education, University of Illinois Chicago, US.
+FAU - Driessen, Erik
+AU  - Driessen E
+AUID- ORCID: 0000-0001-8115-261X
+AD  - Faculty of Health, Medicine & Life Sciences, Maastricht University, NL.
+FAU - Oswald, Kevin
+AU  - Oswald K
+AUID- ORCID: 0009-0007-0517-1377
+AD  - Faculty of Information & Media Studies, Western University, CA.
+FAU - Lingard, Lorelei
+AU  - Lingard L
+AUID- ORCID: 0000-0002-4150-3355
+AD  - Schulich School of Medicine & Dentistry, Western University, CA.
+LA  - eng
+PT  - Journal Article
+DEP - 20260305
+PL  - Netherlands
+TA  - Perspect Med Educ
+JT  - Perspectives on medical education
+JID - 101590643
+SB  - IM
+MH  - *Bibliometrics
+MH  - Humans
+MH  - *Disclosure/standards/statistics & numerical data
+MH  - *Periodicals as Topic/standards/trends/statistics & numerical data
+MH  - *Education, Medical/methods/trends/standards
+MH  - *Artificial Intelligence/trends/standards
+PMC - PMC12962250
+COIS- Erik Driessen is Editor in Chief and Lorelei Lingard is Associate Editor for 
+      Perspectives on Medical Education. They were removed from all editorial processes 
+      relating to the handling of this submission.
+EDAT- 2026/03/09 17:36
+MHDA- 2026/03/09 17:37
+PMCR- 2026/03/05
+CRDT- 2026/03/09 06:28
+PHST- 2026/01/22 00:00 [received]
+PHST- 2026/02/08 00:00 [accepted]
+PHST- 2026/03/09 17:37 [medline]
+PHST- 2026/03/09 17:36 [pubmed]
+PHST- 2026/03/09 06:28 [entrez]
+PHST- 2026/03/05 00:00 [pmc-release]
+AID - 10.5334/pme.2431 [doi]
+PST - epublish
+SO  - Perspect Med Educ. 2026 Mar 5;15(1):212-225. doi: 10.5334/pme.2431. eCollection 
+      2026.
+
+PMID- 38443951
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20260922
+IS  - 1472-6955 (Print)
+IS  - 1472-6955 (Electronic)
+IS  - 1472-6955 (Linking)
+VI  - 23
+IP  - 1
+DP  - 2024 Mar 5
+TI  - The role of the nursing work environment, head nurse leadership and presenteeism 
+      in job embeddedness among new nurses: a cross-sectional multicentre study.
+PG  - 159
+LID - 10.1186/s12912-024-01823-1 [doi]
+LID - 159
+AB  - BACKGROUND: The retention of new nurses has become a major challenge for medical 
+      institutions. Job embeddedness has been seen as a valuable lens for examining 
+      nurse turnover, but greater details about job embeddedness are rarely disclosed, 
+      especially among new nurses. This study aimed to reveal how the nursing work 
+      environment, head nurse leadership and presenteeism shape job embeddedness in 
+      this population from the perspective of conservation of resources (COR) theory. 
+      METHOD: A cross-sectional multicentre study involving 436 participants from 10 
+      cities and 33 hospitals was conducted over 4 months. Samples were selected using 
+      a two-stage convenience sampling method. A sequential multiple mediation model 
+      performed with SPSS-PROCESS was used to analyse the relationships among the 
+      nursing work environment, head nurse leadership, presenteeism and job 
+      embeddedness. RESULTS: The nursing work environment not only directly affects the 
+      job embeddedness of new nurses (β = 0.480, p < 0.001) but also indirectly affects 
+      it through the sequential multiple mediating effects of head nurse leadership and 
+      presenteeism (R(2) = 0.535, F = 82.160, p < 0.001). CONCLUSIONS: New nurses' job 
+      embeddedness needs to be improved. These results suggest that preserving adequate 
+      resources for new nurses, such as work environment resources, head nurse 
+      leadership resources, and individual productivity resources, is an effective way 
+      to shape their job embeddedness. In addition, when a certain resource is 
+      insufficient, fully considering the principles of investment and buffering 
+      between resources and providing reciprocal, alternative, or buffer resources in a 
+      timely manner are necessary to improve new nurses' job embeddedness. LARGE 
+      LANGUAGE MODELS: Large language models (LLMs), such as ChatGPT, were not used 
+      during the writing of this article. An expert native English speaker performed 
+      language revision.
+CI  - © 2024. The Author(s).
+FAU - Fan, Sisi
+AU  - Fan S
+AD  - The Third Xiangya Hospital, Central South University, Changsha, China.
+AD  - Xiangya School of Nursing, Central South University, Changsha, China.
+FAU - Zhou, Siqi
+AU  - Zhou S
+AD  - Xiangya School of Nursing, Central South University, Changsha, China.
+FAU - Ma, Jun
+AU  - Ma J
+AD  - Xiangya School of Nursing, Central South University, Changsha, China.
+FAU - An, Wenhong
+AU  - An W
+AD  - Xiangya School of Nursing, Central South University, Changsha, China.
+FAU - Wang, Honghong
+AU  - Wang H
+AD  - Xiangya School of Nursing, Central South University, Changsha, China.
+FAU - Xiao, Tao
+AU  - Xiao T
+AD  - The Third Xiangya Hospital, Central South University, Changsha, China. 
+      600505@csu.edu.cn.
+LA  - eng
+PT  - Journal Article
+DEP - 20240305
+PL  - England
+TA  - BMC Nurs
+JT  - BMC nursing
+JID - 101088683
+PMC - PMC10913553
+OTO - NOTNLM
+OT  - Head nurse leadership
+OT  - Job embeddedness
+OT  - New nurse retention
+OT  - Nursing work environment
+OT  - Presenteeism
+OT  - Sequential multiple mediations
+COIS- The authors declare no competing interests.
+EDAT- 2024/03/06 00:42
+MHDA- 2024/03/06 00:43
+PMCR- 2024/03/05
+CRDT- 2024/03/05 23:47
+PHST- 2023/10/03 00:00 [received]
+PHST- 2024/02/22 00:00 [accepted]
+PHST- 2024/03/06 00:43 [medline]
+PHST- 2024/03/06 00:42 [pubmed]
+PHST- 2024/03/05 23:47 [entrez]
+PHST- 2024/03/05 00:00 [pmc-release]
+AID - 10.1186/s12912-024-01823-1 [pii]
+AID - 1823 [pii]
+AID - 10.1186/s12912-024-01823-1 [doi]
+PST - epublish
+SO  - BMC Nurs. 2024 Mar 5;23(1):159. doi: 10.1186/s12912-024-01823-1.
+
+PMID- 42110916
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20260511
+LR  - 20260813
+IS  - 2673-253X (Electronic)
+IS  - 2673-253X (Linking)
+VI  - 8
+DP  - 2026
+TI  - Disclosure in the era of generative artificial intelligence.
+PG  - 1826808
+LID - 10.3389/fdgth.2026.1826808 [doi]
+LID - 1826808
+AB  - Generative artificial intelligence (AI) has rapidly become embedded in academic 
+      writing, assisting with tasks ranging from language editing to drafting text and 
+      producing evidence. Despite the wide range of AI use, the expectations for 
+      disclosure remain inconsistent. Several journals use binary disclosure statements 
+      that fail to distinguish minor language assistance from uses that have a 
+      significant impact on the manuscript structure and data interpretation. This 
+      article proposes a risk-proportional approach separating disclosure by risk.
+CI  - © 2026 Aldawsari.
+FAU - Aldawsari, Khalifah A
+AU  - Aldawsari KA
+AD  - Department of Pediatrics, Section of Cardiology, University of Colorado, Aurora, 
+      CO, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20260423
+PL  - Switzerland
+TA  - Front Digit Health
+JT  - Frontiers in digital health
+JID - 101771889
+PMC - PMC13149261
+OTO - NOTNLM
+OT  - disclosure
+OT  - generative artificial intelligence
+OT  - large language models
+OT  - research integrity
+OT  - scientific writing
+COIS- The author(s) declared that this work was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2026/05/11 13:00
+MHDA- 2026/05/11 13:01
+PMCR- 2026/04/23
+CRDT- 2026/05/11 06:47
+PHST- 2026/03/10 00:00 [received]
+PHST- 2026/03/31 00:00 [revised]
+PHST- 2026/04/06 00:00 [accepted]
+PHST- 2026/05/11 13:01 [medline]
+PHST- 2026/05/11 13:00 [pubmed]
+PHST- 2026/05/11 06:47 [entrez]
+PHST- 2026/04/23 00:00 [pmc-release]
+AID - 10.3389/fdgth.2026.1826808 [doi]
+PST - epublish
+SO  - Front Digit Health. 2026 Apr 23;8:1826808. doi: 10.3389/fdgth.2026.1826808. 
+      eCollection 2026.
+
+PMID- 38875593
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+LR  - 20260307
+IS  - 2817-1705 (Electronic)
+IS  - 2817-1705 (Linking)
+VI  - 3
+DP  - 2024 May 16
+TI  - Sample Size Considerations for Fine-Tuning Large Language Models for Named Entity 
+      Recognition Tasks: Methodological Study.
+PG  - e52095
+LID - 10.2196/52095 [doi]
+LID - e52095
+AB  - BACKGROUND: Large language models (LLMs) have the potential to support promising 
+      new applications in health informatics. However, practical data on sample size 
+      considerations for fine-tuning LLMs to perform specific tasks in biomedical and 
+      health policy contexts are lacking. OBJECTIVE: This study aims to evaluate sample 
+      size and sample selection techniques for fine-tuning LLMs to support improved 
+      named entity recognition (NER) for a custom data set of conflicts of interest 
+      disclosure statements. METHODS: A random sample of 200 disclosure statements was 
+      prepared for annotation. All "PERSON" and "ORG" entities were identified by each 
+      of the 2 raters, and once appropriate agreement was established, the annotators 
+      independently annotated an additional 290 disclosure statements. From the 490 
+      annotated documents, 2500 stratified random samples in different size ranges were 
+      drawn. The 2500 training set subsamples were used to fine-tune a selection of 
+      language models across 2 model architectures (Bidirectional Encoder 
+      Representations from Transformers [BERT] and Generative Pre-trained Transformer 
+      [GPT]) for improved NER, and multiple regression was used to assess the 
+      relationship between sample size (sentences), entity density (entities per 
+      sentence [EPS]), and trained model performance (F(1)-score). Additionally, 
+      single-predictor threshold regression models were used to evaluate the 
+      possibility of diminishing marginal returns from increased sample size or entity 
+      density. RESULTS: Fine-tuned models ranged in topline NER performance from 
+      F(1)-score=0.79 to F(1)-score=0.96 across architectures. Two-predictor multiple 
+      linear regression models were statistically significant with multiple R(2) 
+      ranging from 0.6057 to 0.7896 (all P<.001). EPS and the number of sentences were 
+      significant predictors of F(1)-scores in all cases ( P<.001), except for the 
+      GPT-2_large model, where EPS was not a significant predictor (P=.184). Model 
+      thresholds indicate points of diminishing marginal return from increased training 
+      data set sample size measured by the number of sentences, with point estimates 
+      ranging from 439 sentences for RoBERTa_large to 527 sentences for GPT-2_large. 
+      Likewise, the threshold regression models indicate a diminishing marginal return 
+      for EPS with point estimates between 1.36 and 1.38. CONCLUSIONS: Relatively 
+      modest sample sizes can be used to fine-tune LLMs for NER tasks applied to 
+      biomedical text, and training data entity density should representatively 
+      approximate entity density in production data. Training data quality and a model 
+      architecture's intended use (text generation vs text processing or 
+      classification) may be as, or more, important as training data volume and model 
+      parameter size.
+CI  - ©Zoltan P Majdik, S Scott Graham, Jade C Shiva Edward, Sabrina N Rodriguez, 
+      Martha S Karnes, Jared T Jensen, Joshua B Barbour, Justin F Rousseau. Originally 
+      published in JMIR AI (https://ai.jmir.org), 16.05.2024.
+FAU - Majdik, Zoltan P
+AU  - Majdik ZP
+AUID- ORCID: 0000-0002-3851-4694
+AD  - Department of Communication, North Dakota State University, Fargo, ND, United 
+      States.
+FAU - Graham, S Scott
+AU  - Graham SS
+AUID- ORCID: 0000-0003-1569-2428
+AD  - Department of Rhetoric & Writing, The University of Texas at Austin, Austin, TX, 
+      United States.
+FAU - Shiva Edward, Jade C
+AU  - Shiva Edward JC
+AUID- ORCID: 0009-0002-2834-4174
+AD  - Department of Rhetoric & Writing, The University of Texas at Austin, Austin, TX, 
+      United States.
+FAU - Rodriguez, Sabrina N
+AU  - Rodriguez SN
+AUID- ORCID: 0009-0005-8024-1625
+AD  - Department of Neurology, The Dell Medical School, The University of Texas at 
+      Austin, Austin, TX, United States.
+FAU - Karnes, Martha S
+AU  - Karnes MS
+AUID- ORCID: 0000-0002-5432-7856
+AD  - Department of Rhetoric & Writing, University of Arkansas Little Rock, Little 
+      Rock, AR, United States.
+FAU - Jensen, Jared T
+AU  - Jensen JT
+AUID- ORCID: 0000-0003-3602-6854
+AD  - Department of Rhetoric & Writing, The University of Texas at Austin, Austin, TX, 
+      United States.
+FAU - Barbour, Joshua B
+AU  - Barbour JB
+AUID- ORCID: 0000-0001-8384-7175
+AD  - Department of Communication, The University of Illinois at Urbana-Champaign, 
+      Urbana, IL, United States.
+FAU - Rousseau, Justin F
+AU  - Rousseau JF
+AUID- ORCID: 0000-0002-2817-9124
+AD  - Statistical Planning and Analysis Section, Department of Neurology, The 
+      University of Texas Southwestern Medical Center, Dallas, TX, United States.
+AD  - Peter O'Donnell Jr. Brain Institute, The University of Texas Southwestern Medical 
+      Center, Dallas, TX, United States.
+LA  - eng
+GR  - R01 GM141476/GM/NIGMS NIH HHS/United States
+GR  - R01 LM014306/LM/NLM NIH HHS/United States
+PT  - Journal Article
+DEP - 20240516
+PL  - Canada
+TA  - JMIR AI
+JT  - JMIR AI
+JID - 9918645789006676
+PMC - PMC11140272
+OTO - NOTNLM
+OT  - annotation
+OT  - conflict of interest
+OT  - disclosure
+OT  - disclosures
+OT  - expert annotation
+OT  - fine-tuning
+OT  - language model
+OT  - large language models
+OT  - machine learning
+OT  - named-entity recognition
+OT  - natural language processing
+OT  - sample
+OT  - sample size
+OT  - statement
+OT  - statements
+OT  - transfer learning
+COIS- Conflicts of Interest: SSG reports grant funding from National Institute of 
+      General Medical Sciences (NIGMS) and the Texas Health and Human Services 
+      Commission. ZPM reports grant funding from NIGMS and National Science Foundation. 
+      SNR reports grant funding from the National Institute of Neurological Disorders 
+      and Stroke. JBB reports grant funding from NIGMS, National Science Foundation, 
+      and Blue Cross Blue Shield/Health Care Service Corporation. JRF reports grant 
+      funding from NIGMS, National Institute of Mental Health (NIMH), National 
+      Institute of Allergy and Infectious Diseases (NIAID), National Library of 
+      Medicine (NLM), Health Care Cost Institute, Austin Public Health, Texas Child 
+      Mental Health Care Consortium, Texas Alzheimer Research and Care Consortium, and 
+      the Michael & Susan Dell Foundation. JFR also reports receiving a grant from the 
+      NIH Division of Loan Repayment. All other authors report no conflicts of 
+      interest.
+EDAT- 2024/06/14 18:42
+MHDA- 2024/06/14 18:43
+PMCR- 2024/05/16
+CRDT- 2024/06/14 16:56
+PHST- 2023/08/22 00:00 [received]
+PHST- 2024/03/30 00:00 [accepted]
+PHST- 2023/12/13 00:00 [revised]
+PHST- 2024/06/14 18:43 [medline]
+PHST- 2024/06/14 18:42 [pubmed]
+PHST- 2024/06/14 16:56 [entrez]
+PHST- 2024/05/16 00:00 [pmc-release]
+AID - v3i1e52095 [pii]
+AID - 10.2196/52095 [doi]
+PST - epublish
+SO  - JMIR AI. 2024 May 16;3:e52095. doi: 10.2196/52095.
+
+PMID- 43156962
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261209
+LR  - 20261209
+IS  - 2410-8219 (Electronic)
+IS  - 0379-6175 (Print)
+IS  - 0379-6175 (Linking)
+VI  - 82
+IP  - 1
+DP  - 2026
+TI  - Artificial intelligence and physiotherapy in South Africa: A call for critical, 
+      ethical and context-sensitive adoption.
+PG  - 2431
+LID - 10.4102/sajp.v82i1.2431 [doi]
+LID - 2431
+AB  - Artificial intelligence (AI), including generative AI, is already entering the 
+      environments in which physiotherapy students learn, physiotherapists practise, 
+      and patients seek health information. In South Africa, this development creates 
+      both opportunities and risks. Artificial intelligence may support learning, 
+      documentation, evidence engagement, patient education, translation and access to 
+      rehabilitation information. However, it may also produce inaccurate or fabricated 
+      outputs, compromise confidentiality, reproduce bias, widen digital inequities and 
+      weaken clinical reasoning if not used judiciously. This State of the Art article 
+      draws on a narrative synthesis of recent literature, professional guidance and 
+      South African regulatory sources to argue that AI literacy should now be 
+      understood as part of physiotherapy professional capability rather than an 
+      optional digital skill or an academic-integrity concern. It proposes the 
+      Contextual, Accountable, Responsible, and Equitable Artificial Intelligence 
+      physiotherapy reflective checklist as a practical prompt for responsible AI use 
+      in education and practice. Contextual, Accountable, Responsible, and Equitable 
+      Artificial Intelligence foregrounds Contextual adaptation, Accountability and 
+      ethics, Reasoning before reliance, Evidence verification, and AI literacy and 
+      transparent use. The checklist is situated within broader AI ethics and 
+      governance frameworks and is offered as a starting point for professional 
+      dialogue, curriculum integration, clinical supervision, and further evaluation, 
+      not as a validated model. CLINICAL IMPLICATIONS: South African physiotherapists, 
+      educators, professional bodies and regulators should move beyond avoidance or 
+      uncritical adoption. Artificial intelligence-generated outputs should be 
+      verified, contextualised, disclosed where required and used in ways that protect 
+      patient confidentiality, equity, professional accountability and the human 
+      reasoning at the centre of physiotherapy practice.
+CI  - © 2026. The Authors.
+FAU - Unger, Marianne
+AU  - Unger M
+AUID- ORCID: 0000-0003-4557-9418
+AD  - Division of Physiotherapy, Faculty of Medicine and Health Sciences, Stellenbosch 
+      University, Tygerberg, South Africa.
+FAU - Adendorff, Hanelie
+AU  - Adendorff H
+AUID- ORCID: 0000-0002-6405-1507
+AD  - Centre for Teaching and Learning, Stellenbosch University, Stellenbosch, South 
+      Africa.
+FAU - Lupton-Smith, Alison
+AU  - Lupton-Smith A
+AUID- ORCID: 0000-0002-5753-1625
+AD  - Division of Physiotherapy, Faculty of Medicine and Health Sciences, Stellenbosch 
+      University, Tygerberg, South Africa.
+LA  - eng
+PT  - Journal Article
+DEP - 20261127
+PL  - South Africa
+TA  - S Afr J Physiother
+JT  - The South African journal of physiotherapy
+JID - 9816433
+PMC - PMC13845385
+OTO - NOTNLM
+OT  - AI literacy
+OT  - South Africa
+OT  - artificial intelligence
+OT  - clinical reasoning
+OT  - ethics
+OT  - health professions education
+OT  - physiotherapy
+OT  - rehabilitation
+COIS- Alison Lupton-Smith declares that she is an editor of the South African Journal 
+      of Physiotherapy. Marianne Unger, Hanelie Adendorff and Alison Lupton-Smith have 
+      no other competing interests to declare.
+EDAT- 2026/12/09 11:31
+MHDA- 2026/12/09 11:32
+PMCR- 2026/11/27
+CRDT- 2026/12/09 05:13
+PHST- 2026/07/02 00:00 [received]
+PHST- 2026/09/01 00:00 [accepted]
+PHST- 2026/12/09 11:32 [medline]
+PHST- 2026/12/09 11:31 [pubmed]
+PHST- 2026/12/09 05:13 [entrez]
+PHST- 2026/11/27 00:00 [pmc-release]
+AID - SAJP-82-2431 [pii]
+AID - 10.4102/sajp.v82i1.2431 [doi]
+PST - epublish
+SO  - S Afr J Physiother. 2026 Nov 27;82(1):2431. doi: 10.4102/sajp.v82i1.2431. 
+      eCollection 2026.
+
+PMID- 42862529
+OWN - NLM
+STAT- Publisher
+LR  - 20261012
+IS  - 1872-4353 (Electronic)
+IS  - 1176-7529 (Linking)
+DP  - 2026 Oct 12
+TI  - Walking the Middle Path : Problem, Policy, and Adaptation to Generative-AI in 
+      Academic Publishing.
+LID - 10.1007/s11673-025-10530-8 [doi]
+AB  - The arrival of publicly-accessible generative-AI tools, such as OpenAI's ChatGPT, 
+      has significantly disrupted standard practice in education, research, and 
+      publishing. Academic publishers and journals, in particular, have responded by 
+      adopting policies which reflect both how they perceive the problems that 
+      generative-AI tools pose, and what kinds of solutions address these issues while 
+      remaining consistent with key scholarly values: integrity, transparency, and the 
+      primacy of human authorship. This article surveys the current state of 
+      generative-AI in academic publishing-including relevant policies at the publisher 
+      and journal-level-in anticipation of the JBI's forthcoming policies concerning 
+      generative-AI disclosure in manuscript submission and peer-review. Mirroring the 
+      emerging policy consensus concerning generative-AI use in academic publishing, 
+      this paper proposes that 'AI-disclosure statements' constitute an adaptive 
+      'middle path' between prohibition and unrestricted permissiveness. Beyond this, 
+      though, we argue that AI-disclosure statements are valuable for their potential 
+      to codify desirable norms governing generative-AI use in publishing, and so to 
+      subtly influence the underlying 'academic form of life' for the better. We 
+      conclude by discussing one possible outcome of this influence, suggesting that it 
+      may represent a solution to problems raised by recent criticism of AI-disclosure 
+      statements.
+CI  - © 2026. The Author(s).
+FAU - Kelly, Liam C
+AU  - Kelly LC
+AUID- ORCID: 0009-0006-6755-1618
+AD  - Deakin University, Melbourne Burwood Campus, 221 Burwood Hwy, Burwood, VIC, 3125, 
+      Australia. lckelly@deakin.edu.au.
+FAU - Istratoaie, Anna
+AU  - Istratoaie A
+AD  - Deakin University, Melbourne Burwood Campus, 221 Burwood Hwy, Burwood, VIC, 3125, 
+      Australia.
+FAU - Dowling, Lachlan J
+AU  - Dowling LJ
+AD  - Deakin University, Geelong Waterfront Campus, 1 Gheringhap St, Geelong, VIC, 
+      3220, Australia.
+FAU - Ward, Sarah A
+AU  - Ward SA
+AD  - Deakin University, Geelong Waurn Ponds Campus, 75 Pigdons Rd, Waurn Ponds, VIC, 
+      3216, Australia.
+LA  - eng
+PT  - Journal Article
+DEP - 20261012
+PL  - Netherlands
+TA  - J Bioeth Inq
+JT  - Journal of bioethical inquiry
+JID - 101250741
+SB  - IM
+OTO - NOTNLM
+OT  - Artificial intelligence
+OT  - Bioethics
+OT  - Disclosure
+OT  - Higher education
+OT  - Publishing
+OT  - Transparency
+COIS- Declarations. Competing interests: The authors have no competing interests to 
+      disclose.
+EDAT- 2026/10/12 17:30
+MHDA- 2026/10/12 17:30
+CRDT- 2026/10/12 11:50
+PHST- 2025/06/30 00:00 [received]
+PHST- 2025/11/03 00:00 [accepted]
+PHST- 2026/10/12 17:30 [medline]
+PHST- 2026/10/12 17:30 [pubmed]
+PHST- 2026/10/12 11:50 [entrez]
+AID - 10.1007/s11673-025-10530-8 [pii]
+AID - 10.1007/s11673-025-10530-8 [doi]
+PST - aheadofprint
+SO  - J Bioeth Inq. 2026 Oct 12. doi: 10.1007/s11673-025-10530-8.
+
+PMID- 42952633
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261029
+LR  - 20261030
+IS  - 2624-8212 (Electronic)
+IS  - 2624-8212 (Linking)
+VI  - 9
+DP  - 2026
+TI  - AI use and risk disclosure by investment advisers.
+PG  - 1969257
+LID - 10.3389/frai.2026.1969257 [doi]
+LID - 1969257
+AB  - INTRODUCTION: Investment advisers increasingly report using artificial 
+      intelligence (AI), but little is known about what they disclose about it in 
+      fiduciary filings. The SEC brought its first AI-washing enforcement actions in 
+      2024, so regulators and researchers need a reproducible measure of AI disclosure. 
+      We provide large-sample evidence on AI disclosure in Form ADV Part 2A brochures 
+      and show how the estimate depends on measurement design. METHODS: We drew a 
+      stratified random sample of 400 SEC-registered investment advisers from a 
+      population of 16,223 firms, crossing adviser type (private-fund vs. 
+      wealth/retail) with 2024 assets-under-management (AUM) quartile. A large language 
+      model (LLM) classified the 388 available brochures under a prespecified 
+      five-label typology: investment-process use, operational or client-service use, 
+      AI-related risk, explicit non-use, and named AI vendors. We treated the LLM as a 
+      measurement instrument and validated it three ways: same-family reproducibility, 
+      blinded cross-family recoding of 180 brochures, and human verification of 158 
+      cases. Secondary analyses compared brochures with 283 matched firm websites and 
+      applied a screen derived from SEC enforcement orders. RESULTS: AI use is 
+      disclosed in 23.7% of brochures (22.7% survey-weighted), while 27.6% contain 
+      AI-related risk language. The within-brochure difference is significant (McNemar 
+      p = 0.036). Disclosure rises from 10.4% in the smallest AUM quartile to 43.8% in 
+      the largest, and is higher among private-fund advisers. Against human coding, the 
+      composite any-use measure achieves precision of 0.76 and sensitivity of 0.81. The 
+      same corpus yields estimates of 9.9%, 13.1%, and 23.7% under alternative 
+      constructs, adviser universes, and weighting schemes. A literal keyword rule 
+      misses or mislabels roughly a quarter of cases. A raw 17.3-percentage-point 
+      brochure-website gap disappears after conditioning on document length. None of 
+      the five enforcement-screen matches was adjudicated as an unsubstantiated 
+      promotional claim. DISCUSSION: Advisers present AI at least as often as a risk as 
+      a capability, and disclosure is concentrated among larger and private-fund 
+      advisers. AI-disclosure prevalence reflects measurement design as much as adviser 
+      behavior, so estimates should be reported with their construct, universe, 
+      weighting, and validation. The validated framework and an open reproducibility 
+      capsule provide a baseline for monitoring AI claims and AI-washing in investment 
+      management.
+CI  - Copyright © 2026 Chincholikar and Chawla.
+FAU - Chincholikar, Samir
+AU  - Chincholikar S
+AD  - Independent Researcher, New York City, NY, United States.
+FAU - Chawla, Robin
+AU  - Chawla R
+AD  - Independent Researcher, New York City, NY, United States.
+LA  - eng
+PT  - Journal Article
+DEP - 20261014
+PL  - Switzerland
+TA  - Front Artif Intell
+JT  - Frontiers in artificial intelligence
+JID - 101770551
+PMC - PMC13713497
+OTO - NOTNLM
+OT  - AI-washing
+OT  - artificial intelligence
+OT  - fiduciary disclosure
+OT  - form ADV
+OT  - generative AI
+OT  - investment advisers
+OT  - large language models
+OT  - text classification
+COIS- The author(s) declared that this work was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest.
+EDAT- 2026/10/29 15:20
+MHDA- 2026/10/29 15:21
+PMCR- 2026/10/14
+CRDT- 2026/10/29 05:04
+PHST- 2026/08/16 00:00 [received]
+PHST- 2026/09/28 00:00 [revised]
+PHST- 2026/09/30 00:00 [accepted]
+PHST- 2026/10/29 15:21 [medline]
+PHST- 2026/10/29 15:20 [pubmed]
+PHST- 2026/10/29 05:04 [entrez]
+PHST- 2026/10/14 00:00 [pmc-release]
+AID - 10.3389/frai.2026.1969257 [doi]
+PST - epublish
+SO  - Front Artif Intell. 2026 Oct 14;9:1969257. doi: 10.3389/frai.2026.1969257. 
+      eCollection 2026.
+
+PMID- 42968821
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261102
+LR  - 20261112
+IS  - 2156-8650 (Electronic)
+IS  - 2156-8650 (Linking)
+VI  - 36
+IP  - 5
+DP  - 2026 Oct
+TI  - Making Generative AI Use Visible in a Foundational Health-Sciences Course: 
+      Effects on Learning, Verification and Attribution.
+PG  - 2575-2584
+LID - 10.1007/s40670-026-02848-8 [doi]
+AB  - Generative artificial intelligence (GenAI) is increasingly used in 
+      health-sciences education, but its benefits in assessed coursework depend on 
+      whether students use it in accountable and educationally productive ways. In 
+      foundational courses, educators need practical alternatives to both unrestricted 
+      use and blanket prohibition. We implemented a course-based GenAI support package 
+      in an anatomy and physiology course that aimed to make students' AI use visible 
+      through four components: risk-tier guidance, a GenAI use statement, a 
+      verification log, and instructor checkpoints. We evaluated the package using a 
+      quasi-experimental mixed-methods design with two undergraduate biomedical 
+      engineering classes (intervention n = 34; control n = 33). Outcomes included 
+      three rubric-scored course reports, a final ethics-focused assessment, two 
+      objective structured practical examination stations, survey-based responsible-use 
+      indicators, and semi-structured interviews. Compared with business-as-usual 
+      teaching, students in the intervention class had higher cumulative report 
+      performance (21.59 [3.56] vs. 17.91 [4.12] out of 30; Cohen's d = 0.96) and 
+      stronger performance on the final ethics-focused assessment (14.53 [2.11] vs. 
+      12.36 [2.33] out of 20; d = 0.98). They also showed stronger disclosure and 
+      attribution practices and improved verification behaviours across repeated 
+      coursework. Qualitative findings suggested that making AI use visible helped 
+      students clarify boundaries of acceptable use, check claims more systematically, 
+      and connect GenAI-supported drafting to course-relevant reasoning and evidence 
+      use. A course-based support package that makes GenAI use visible may offer 
+      health-sciences educators a feasible way to integrate GenAI into assessed 
+      coursework while strengthening verification, attribution and learning, rather 
+      than relying on blanket bans alone. SUPPLEMENTARY INFORMATION: The online version 
+      contains supplementary material available at 
+      https://doi.org/10.1007/s40670-026-02848-8.
+CI  - © The Author(s) under exclusive licence to International Association of Medical 
+      Science Educators 2026. Springer Nature or its licensor (e.g. a society or other 
+      partner) holds exclusive rights to this article under a publishing agreement with 
+      the author(s) or other rightsholder(s); author self-archiving of the accepted 
+      manuscript version of this article is solely governed by the terms of such 
+      publishing agreement and applicable law.
+FAU - Li, Xinhui
+AU  - Li X
+AUID- ORCID: 0000-0002-3847-117X
+AD  - School of Biomedical Engineering, Shanghai Jiao Tong University, Shanghai, 200240 
+      China. ROR: https://ror.org/0220qvk04. GRID: grid.16821.3c. ISNI: 0000 0004 0368 
+      8293
+LA  - eng
+PT  - Journal Article
+DEP - 20260731
+PL  - United States
+TA  - Med Sci Educ
+JT  - Medical science educator
+JID - 101625548
+PMC - PMC13723544
+OTO - NOTNLM
+OT  - Accountable use
+OT  - Anatomy and physiology
+OT  - Assessed coursework
+OT  - Generative AI
+OT  - Health-sciences education
+COIS- Competing InterestsThe author declares no competing interests.
+EDAT- 2026/11/02 05:29
+MHDA- 2026/11/02 05:30
+PMCR- 2027/10/01
+CRDT- 2026/11/02 03:54
+PHST- 2026/04/23 00:00 [received]
+PHST- 2026/07/27 00:00 [accepted]
+PHST- 2026/11/02 05:30 [medline]
+PHST- 2026/11/02 05:29 [pubmed]
+PHST- 2026/11/02 03:54 [entrez]
+PHST- 2027/10/01 00:00 [pmc-release]
+AID - 2848 [pii]
+AID - 10.1007/s40670-026-02848-8 [doi]
+PST - epublish
+SO  - Med Sci Educ. 2026 Jul 31;36(5):2575-2584. doi: 10.1007/s40670-026-02848-8. 
+      eCollection 2026 Oct.
+
+PMID- 43115015
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20261201
+LR  - 20261203
+IS  - 2368-7959 (Electronic)
+IS  - 2368-7959 (Linking)
+VI  - 13
+DP  - 2026 Nov 27
+TI  - Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical 
+      Promise, Human Factors, and Implementation Challenges.
+PG  - e101785
+LID - 10.2196/101785 [doi]
+LID - e101785
+AB  - BACKGROUND: The rapid integration of large language models (LLMs) into mental 
+      health care presents clinical opportunities alongside important ethical 
+      challenges. Despite a growing literature proposing LLMs for diagnostic, 
+      therapeutic, and supportive roles, a comprehensive synthesis of their empirical 
+      efficacy, technical frameworks, and clinical safety profile remains limited. 
+      OBJECTIVE: This scoping review mapped evidence on the clinical outcomes and 
+      reported efficacy of LLM-based interventions, characterized user psychological 
+      impacts, examined commercial deployment patterns, and identified long-term 
+      behavioral implications and governance needs. METHODS: Following the PRISMA-ScR 
+      (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for 
+      Scoping Reviews) framework, we searched 5 sources: PubMed, arXiv, Semantic 
+      Scholar, OpenAlex (queried via their public APIs), and PsycINFO (searched 
+      manually through an institutional ProQuest library interface). Record 
+      identification used conventional keyword and Boolean queries; AI was not used to 
+      discover or retrieve records. A semiautomated pipeline then applied LLM-assisted 
+      title and abstract screening (Google Gemini models) against the review 
+      eligibility criteria after deduplication (n=792 unique records screened). 
+      Full-text assessment yielded 241 included sources for qualitative synthesis; 
+      studies reporting quantitative clinical or psychological outcomes were summarized 
+      as a structured narrative organized by study design, publication status, 
+      evidentiary maturity, psychological construct, and AI-authorship disclosure 
+      conditions. Agreement between the model's screening decisions and independent, 
+      blinded human reviewers was subsequently quantified on stratified samples in a 
+      post hoc validation. RESULTS: Of 803 records identified (792 after 
+      deduplication), 317 advanced to full-text review, and 241 sources were included. 
+      Thematic synthesis identified 5 core themes: (1) clinical applications, (2) 
+      technical frameworks, (3) evaluation and metrics, (4) challenges and limitations, 
+      and (5) governance and future directions. Across the quantitative evidence base, 
+      randomized controlled trials tended to report modest or null between-group 
+      effects, whereas uncontrolled designs reported larger contrasts that cannot be 
+      causally attributed to the LLM because of the limitations of their study designs. 
+      Where AI authorship was experimentally disclosed, studies reported lower 
+      empathy-related ratings relative to comparators. CONCLUSIONS: The evidence base 
+      for LLMs in mental health is early stage, heterogeneous, and methodologically 
+      variable. LLM-based tools show promise in circumscribed settings; however, 
+      effects are often modest and tightly conditioned by implementation context, 
+      disclosure practices, and human factors including user expectations, trust, and 
+      engagement. Future research should prioritize well-controlled longitudinal trials 
+      alongside robust governance frameworks and human-in-the-loop safeguards to 
+      protect safety, equity, and privacy.
+CI  - © Reza Babaei, Samuel Cheng, Dan Li, Jie Cao, Shangqing Zhao. Originally 
+      published in JMIR Mental Health (https://mental.jmir.org).
+FAU - Babaei, Reza
+AU  - Babaei R
+AUID- ORCID: 0000-0001-6257-7719
+AD  - School of Electrical and Computer Engineering, The University of Oklahoma, 4502 
+      E41st #4W404 Schusterman Center, Norman, OK, 74135, United States, 1 9184010409.
+FAU - Cheng, Samuel
+AU  - Cheng S
+AUID- ORCID: 0000-0002-5439-1137
+AD  - School of Electrical and Computer Engineering, The University of Oklahoma, 4502 
+      E41st #4W404 Schusterman Center, Norman, OK, 74135, United States, 1 9184010409.
+FAU - Li, Dan
+AU  - Li D
+AUID- ORCID: 0000-0003-1603-6182
+AD  - Hudson College of Public Health, University of Oklahoma Harold Hamm Health 
+      Campus, Oklahoma City, OK, United States.
+FAU - Cao, Jie
+AU  - Cao J
+AUID- ORCID: 0000-0001-8268-954X
+AD  - School of Computer Science, The University of Oklahoma, Norman, OK, United 
+      States.
+FAU - Zhao, Shangqing
+AU  - Zhao S
+AUID- ORCID: 0000-0001-8543-2977
+AD  - School of Computer Science, The University of Oklahoma, Norman, OK, United 
+      States.
+LA  - eng
+PT  - Journal Article
+PT  - Scoping Review
+DEP - 20261127
+PL  - Canada
+TA  - JMIR Ment Health
+JT  - JMIR mental health
+JID - 101658926
+SB  - IM
+MH  - Humans
+MH  - *Large Language Models
+MH  - *Mental Disorders/therapy
+MH  - *Mental Health Services
+PMC - PMC13821008
+OTO - NOTNLM
+OT  - ChatGPT
+OT  - chatbots
+OT  - digital mental health
+OT  - generative artificial intelligence
+OT  - human factors
+OT  - large language models
+OT  - mental health
+OT  - psychotherapy
+OT  - scoping review
+COIS- Conflicts of Interest: The authors declare no conflicts of interest. Google 
+      Gemini models were used as a methodological tool within the review workflow, as 
+      described in the Methods and the Generative AI Disclosure; this reflects a 
+      pragmatic tooling choice and does not imply endorsement of any specific LLM 
+      platform.
+EDAT- 2026/12/01 05:32
+MHDA- 2026/12/01 05:33
+PMCR- 2026/11/27
+CRDT- 2026/12/01 03:53
+PHST- 2026/05/19 00:00 [received]
+PHST- 2026/09/23 00:00 [revised]
+PHST- 2026/10/06 00:00 [accepted]
+PHST- 2026/12/01 05:33 [medline]
+PHST- 2026/12/01 05:32 [pubmed]
+PHST- 2026/12/01 03:53 [entrez]
+PHST- 2026/11/27 00:00 [pmc-release]
+AID - v13i1e101785 [pii]
+AID - 101785 [pii]
+AID - 10.2196/101785 [doi]
+PST - epublish
+SO  - JMIR Ment Health. 2026 Nov 27;13:e101785. doi: 10.2196/101785.
+
+PMID- 41667957
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20260627
+LR  - 20260813
+IS  - 1471-2288 (Electronic)
+IS  - 1471-2288 (Linking)
+VI  - 26
+IP  - 1
+DP  - 2026 Feb 11
+TI  - Bibliometric, methodological and reporting characteristics of systematic reviews 
+      with explicit AI disclosure statements: an exploratory meta-research study.
+LID - 10.1186/s12874-026-02796-2 [doi]
+LID - 59
+AB  - INTRODUCTION: The exponential increase in systematic reviews (SRs), accelerated 
+      by LLM-based generative AI and non-LLM automation tools, risks redundancy, 
+      overlap, and research waste. However, there is limited empirical evidence on how 
+      SRs that disclose AI use apply and report these tools in practice, including the 
+      extent of transparency and validation. AIM: To assess the methodological and 
+      reporting features of SRs that explicitly acknowledge LLM-based and non-LLM 
+      automation tools’ use in a dedicated statement, and to examine how these features 
+      relate to bibliometric characteristics of these SRs. METHODS: An exploratory, 
+      cross-sectional, meta-research study with individual SRs as the unit of analysis. 
+      A random sample was drawn from a purposively defined stratum, comprising only SRs 
+      with designated AI statements. Screening was conducted by a single researcher; 
+      data extraction was performed by one researcher and independently verified by 
+      four others. Descriptive analyses were supplemented by Wilcoxon rank-sum tests, 
+      Spearman’s ρ, and χ² tests. RESULTS: We included 188 SRs; 75% reported using 
+      LLMs, and in 92% of studies LLM-based and non-LLM automation tools were used for 
+      manuscript writing. Reviews with designated AI statements were predominantly 
+      published in Elsevier or Elsevier-supported journals (70.2%). Only 42% referenced 
+      a pre-registered protocol; the median time from protocol registration to first 
+      journal submission was 267 days. Reviews with more included studies were 
+      published in higher-impact journals (ρ = 0.34, p < 0.0001), as were reviews led 
+      by authors affiliated with high-income countries (W = 1931.5, p < 0.0001). 
+      Reviews with more authors were more likely to have a pre-registered protocol (χ² 
+      = 20.54, p < 0.0001), and pre-registered reviews more often adhered to a 
+      reporting checklist (χ² = 8.93, p = 0.0027). CONCLUSIONS: LLM-based and non-LLM 
+      automation tools were used predominantly for writing. Sharing of prompts and 
+      human-validation procedures was insufficient, and many reviews exhibited 
+      methodological and reporting weaknesses. Clearer guidance is needed to support 
+      transparent, rigorous use of LLM-based and non-LLM automation tools in SRs.
+FAU - Bastounis, Anastasios
+AU  - Bastounis A
+AUID- ORCID: 0000-0001-5861-9373
+AD  - Division of Population Health, School of Medicine and Population Health, 
+      Sheffield Centre for Health and Related Research (SCHARR), University of 
+      Sheffield, Regent Court, 30 Regent Street, Sheffield, S1 4DA, UK. 
+      a.bastounis@sheffield.ac.uk.
+FAU - Lagojda, Lukasz
+AU  - Lagojda L
+AUID- ORCID: 0000-0001-9793-3672
+AD  - Division of Population Health, School of Medicine and Population Health, 
+      Sheffield Centre for Health and Related Research (SCHARR), University of 
+      Sheffield, Regent Court, 30 Regent Street, Sheffield, S1 4DA, UK.
+AD  - Warwickshire Institute for the Study of Diabetes, Endocrinology and Metabolism 
+      (WISDEM), University Hospitals Coventry & Warwickshire NHS Trust, CV2 2DX, 
+      Coventry, UK.
+FAU - Sheppard, William
+AU  - Sheppard W
+AUID- ORCID: 0000-0002-2691-6469
+AD  - Division of Population Health, School of Medicine and Population Health, 
+      Sheffield Centre for Health and Related Research (SCHARR), University of 
+      Sheffield, Regent Court, 30 Regent Street, Sheffield, S1 4DA, UK.
+AD  - School of Psychology, Faculty of Medicine and Health, University of Leeds, 
+      University Road, Leeds, LS2 9JT, UK.
+FAU - Daly, George
+AU  - Daly G
+AUID- ORCID: 0000-0002-2367-9584
+AD  - Division of Population Health, School of Medicine and Population Health, 
+      Sheffield Centre for Health and Related Research (SCHARR), University of 
+      Sheffield, Regent Court, 30 Regent Street, Sheffield, S1 4DA, UK.
+FAU - Poku, Edith
+AU  - Poku E
+AUID- ORCID: 0000-0001-6549-5081
+AD  - Division of Population Health, School of Medicine and Population Health, 
+      Sheffield Centre for Health and Related Research (SCHARR), University of 
+      Sheffield, Regent Court, 30 Regent Street, Sheffield, S1 4DA, UK.
+FAU - Booth, Andrew
+AU  - Booth A
+AD  - Division of Population Health, School of Medicine and Population Health, 
+      Sheffield Centre for Health and Related Research (SCHARR), University of 
+      Sheffield, Regent Court, 30 Regent Street, Sheffield, S1 4DA, UK.
+LA  - eng
+PT  - Journal Article
+DEP - 20260211
+PL  - England
+TA  - BMC Med Res Methodol
+JT  - BMC medical research methodology
+JID - 100968545
+SB  - IM
+MH  - Humans
+MH  - *Bibliometrics
+MH  - Large Language Models
+MH  - Cross-Sectional Studies
+MH  - *Systematic Reviews as Topic
+MH  - *Research Design
+MH  - Generative Artificial Intelligence
+MH  - *Artificial Intelligence
+MH  - Research Report/standards
+MH  - *Disclosure
+PMC - PMC12997672
+OTO - NOTNLM
+OT  - ChatGPT
+OT  - LLMs
+OT  - Meta-research
+OT  - Methods
+OT  - Reporting
+OT  - Systematic reviews
+COIS- Declarations. Ethics approval and consent to participate: Not Applicable as this 
+      is a meta-research study using secondary data that has already been published. 
+      Consent for publication: Not applicable. Competing interests: The authors declare 
+      no competing interests.
+EDAT- 2026/02/11 00:39
+MHDA- 2026/06/27 12:37
+PMCR- 2026/02/11
+CRDT- 2026/02/10 23:44
+PHST- 2025/10/14 00:00 [received]
+PHST- 2026/02/04 00:00 [accepted]
+PHST- 2026/06/27 12:37 [medline]
+PHST- 2026/02/11 00:39 [pubmed]
+PHST- 2026/02/10 23:44 [entrez]
+PHST- 2026/02/11 00:00 [pmc-release]
+AID - 10.1186/s12874-026-02796-2 [pii]
+AID - 2796 [pii]
+AID - 10.1186/s12874-026-02796-2 [doi]
+PST - epublish
+SO  - BMC Med Res Methodol. 2026 Feb 11;26(1):59. doi: 10.1186/s12874-026-02796-2.
+
+PMID- 41688013
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20261206
+LR  - 20261206
+IS  - 1553-4669 (Electronic)
+IS  - 1553-4650 (Linking)
+VI  - 33
+IP  - 12
+DP  - 2026 Dec
+TI  - Artificial Intelligence in Academic Publishing: A Comparative Analysis of Author 
+      and Reviewer Guidelines Across Major Obstetrics and Gynecology Journals.
+PG  - 1927-1931
+LID - S1553-4650(26)00105-6 [pii]
+LID - 10.1016/j.jmig.2026.02.014 [doi]
+AB  - The rapid integration of Large Language Models (LLMs) into biomedical publishing 
+      necessitates clear ethical frameworks, yet current policies in obstetrics and 
+      gynecology remain heterogeneous. This study systematically evaluated the 
+      "Instructions for Authors" and ethical guidelines of ten high-impact obstetrics 
+      and gynecology journals-representing Elsevier, Wolters Kluwer, Oxford University 
+      Press, and Wiley-to identify areas of consensus and critical policy gaps. Data 
+      collected through January 4, 2026, revealed that while some journals rely on 
+      broad publisher mandates, others maintain specific, divergent guidelines. 
+      Universal consensus exists regarding the prohibition of artificial intelligence 
+      (AI) authorship, the requirement for full human accountability, and the exclusion 
+      of AI from peer review to preserve confidentiality. However, significant 
+      variation was identified in disclosure protocols, the permissibility of AI for 
+      content drafting versus linguistic editing, and the management of AI-generated 
+      visual content. Critical gaps remain regarding standardized taxonomies, bias 
+      mitigation, and post-publication accountability. To address these disparities, we 
+      propose a unified, tiered framework-categorizing AI use as prohibited, 
+      supervised, or allowed-alongside a standardized disclosure statement. Harmonizing 
+      these standards is essential to maintain research integrity and reduce author 
+      confusion, while preserving scientific rigor and trust in obstetrics and 
+      gynecology research.
+CI  - Copyright © 2026 AAGL. Published by Elsevier Inc. All rights reserved.
+FAU - Erden, Murat
+AU  - Erden M
+AD  - Department of Obstetrics, Gynecology and Reproductive Sciences (Dr Erden), Yale 
+      University School of Medicine, New Haven, Connecticut. Electronic address: 
+      haldunmurat.erden@yale.edu.
+FAU - Chiappetti, Andrea
+AU  - Chiappetti A
+AD  - Department of Obstetrics and Gynecology (Drs Chiappetti and Kho), University of 
+      Arizona College of Medicine - Phoenix / Banner - University Medical Center 
+      Phoenix, Phoenix, Arizona.
+FAU - Kho, Rosanne M
+AU  - Kho RM
+AD  - Department of Obstetrics and Gynecology (Drs Chiappetti and Kho), University of 
+      Arizona College of Medicine - Phoenix / Banner - University Medical Center 
+      Phoenix, Phoenix, Arizona.
+LA  - eng
+PT  - Comparative Study
+PT  - Journal Article
+DEP - 20260211
+PL  - United States
+TA  - J Minim Invasive Gynecol
+JT  - Journal of minimally invasive gynecology
+JID - 101235322
+SB  - IM
+MH  - *Artificial Intelligence
+MH  - *Obstetrics
+MH  - *Gynecology
+MH  - Humans
+MH  - *Publishing/standards
+MH  - *Authorship/standards
+MH  - *Periodicals as Topic/standards
+MH  - *Editorial Policies
+MH  - *Guidelines as Topic
+MH  - Generative Artificial Intelligence
+OTO - NOTNLM
+OT  - Academic publishing
+OT  - Artificial intelligence
+OT  - Editorial policy
+OT  - Gynecology
+OT  - Research integrity
+EDAT- 2026/02/14 05:30
+MHDA- 2026/12/06 17:34
+CRDT- 2026/02/13 19:15
+PHST- 2026/01/13 00:00 [received]
+PHST- 2026/02/04 00:00 [revised]
+PHST- 2026/02/05 00:00 [accepted]
+PHST- 2026/12/06 17:34 [medline]
+PHST- 2026/02/14 05:30 [pubmed]
+PHST- 2026/02/13 19:15 [entrez]
+AID - S1553-4650(26)00105-6 [pii]
+AID - 10.1016/j.jmig.2026.02.014 [doi]
+PST - ppublish
+SO  - J Minim Invasive Gynecol. 2026 Dec;33(12):1927-1931. doi: 
+      10.1016/j.jmig.2026.02.014. Epub 2026 Feb 11.
+
+PMID- 42106879
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20260509
+LR  - 20260813
+IS  - 2058-8615 (Electronic)
+IS  - 2058-8615 (Linking)
+VI  - 11
+IP  - 1
+DP  - 2026 May 10
+TI  - A call for clarity: a unified checklist for reporting use of large language 
+      models in writing scientific manuscripts.
+LID - 10.1186/s41073-026-00212-3 [doi]
+LID - 24
+AB  - The rapid integration of generative artificial intelligence (Gen AI) into 
+      academic writing has outpaced the establishment of consistent norms for 
+      responsible and transparent disclosure. Leading organizations including the 
+      International Committee of Medical Journal Editors (ICMJE), the Committee on 
+      Publication Ethics (COPE), the World Association of Medical Editors (WAME), and 
+      the European Commission, Directorate-General for Research and Innovation have 
+      issued guidance affirming that AI tools cannot be listed as authors and must be 
+      transparently disclosed. However, what remains missing is both a cross-journal 
+      consensus and guidance for authors on what constitutes acceptable versus 
+      unacceptable use of Gen AI. Furthermore, as authors may employ Gen AI at 
+      multiple, distinct stages of manuscript preparation, they currently have no 
+      standardized or granular method to report this varied use in sufficient detail. 
+      This ambiguity creates a critical gap between high-level disclosure principles 
+      and practical implementation, threatening not necessarily the integrity of the 
+      underlying research itself, but the reader's and editor's ability to objectively 
+      assess the reliability and provenance of reported findings.This paper responds to 
+      that gap by proposing a structured, domain-based framework for reporting Gen AI 
+      use in scholarly manuscripts. Drawing on a synthesis of evolving editorial 
+      statements and guidelines, we outline three domains in which Gen AI is commonly 
+      employed: conceptual contributions, linguistic assistance, and research 
+      assistance. For each domain, we distinguish uses that are generally acceptable 
+      from those that raise ethical or integrity concerns, providing examples to guide 
+      authors, reviewers, and journal editors and editorial staff.To operationalize 
+      this framework, we introduce a prototype of an online Gen AI use disclosure form 
+      that guides authors through documenting their use of Gen AI across the three 
+      domains. The tool automatically generates a standardized disclosure statement and 
+      assigns a unique, citable reference number. This reference number links to a 
+      persistent, publicly accessible summary of the declared Gen AI use, creating a 
+      transparent and auditable record. This system is proposed as a 'living' platform, 
+      designed to evolve through consensus among journal editors and editorial staff, 
+      authors, and research integrity organizations, functioning similarly to other 
+      reporting guidelines hosted by the EQUATOR Network.This system moves beyond ad 
+      hoc, narrative statements to establish a proactive and standardized disclosure 
+      process around the use of Gen AI in scholarly publishing. By embedding 
+      transparency, human accountability, and traceability directly into the 
+      publication workflow, our approach complements existing frameworks for authorship 
+      and conflict of interest. Like conflict-of-interest disclosures, AI use 
+      statements surface information that allows readers to contextualize potential 
+      risks and judge credibility for themselves. Ultimately, this work advances a 
+      practical model to strengthen trust between authors, journal editors and 
+      editorial staff, and readers, aligning the promise of generative AI with the 
+      enduring principles of research integrity.
+CI  - © 2026. The Author(s).
+FAU - Mehta, Neil
+AU  - Mehta N
+AUID- ORCID: 0000-0001-8342-4252
+AD  - Cleveland Clinic Lerner College of Medicine of Case Western Reserve University 
+      School of Medicine, Cleveland, Ohio, USA. mehtan@ccf.org.
+FAU - Felder, Ryan Marshall
+AU  - Felder RM
+AUID- ORCID: 0000-0003-1306-4946
+AD  - Cleveland Clinic Center for Bioethics, Cleveland, Ohio, USA.
+FAU - Kodish, Eric
+AU  - Kodish E
+AUID- ORCID: 0009-0000-1609-3609
+AD  - Cleveland Clinic Lerner College of Medicine of Case Western Reserve University 
+      School of Medicine, Cleveland, Ohio, USA.
+AD  - Case Western Reserve University, Cleveland, Ohio, USA.
+FAU - Imrey, Peter B
+AU  - Imrey PB
+AUID- ORCID: 0000-0002-0533-4603
+AD  - Department of Quantitative Health Sciences, Cleveland Clinic, Cleveland Clinic 
+      Lerner College of Medicine of Case Western Reserve University School of Medicine, 
+      Cleveland, Ohio, USA.
+FAU - Frankel, Richard M
+AU  - Frankel RM
+AUID- ORCID: 0000-0003-4132-4506
+AD  - Indiana University School of Medicine, Indianapolis, Indiana, USA.
+LA  - eng
+PT  - Letter
+DEP - 20260510
+PL  - England
+TA  - Res Integr Peer Rev
+JT  - Research integrity and peer review
+JID - 101676020
+PMC - PMC13157658
+OTO - NOTNLM
+OT  - Gen AI Disclosure
+OT  - Generative Artificial Intelligence
+OT  - Publication ethics
+OT  - Research transparency
+OT  - Standardize Acceptable AI Use
+COIS- Declarations. Ethics approval and consent to participate: Not applicable. Consent 
+      for publication: Not applicable. Competing interests: The authors declare no 
+      competing interests. Disclosure re’ use of AI: The authors used ChatGPT 5 to 
+      assist in the linguistic domain for clarity, conciseness and readability during 
+      preparation of the original manuscript. Claude Sonnet 4.6 was used for the same 
+      purpose to help with the revision on the original manuscript. All AI-assisted 
+      content was reviewed, edited, and verified by the human authors, who take full 
+      responsibility for the integrity of the work.
+EDAT- 2026/05/10 05:18
+MHDA- 2026/05/10 05:19
+PMCR- 2026/05/10
+CRDT- 2026/05/09 23:41
+PHST- 2025/12/17 00:00 [received]
+PHST- 2026/04/07 00:00 [accepted]
+PHST- 2026/05/10 05:19 [medline]
+PHST- 2026/05/10 05:18 [pubmed]
+PHST- 2026/05/09 23:41 [entrez]
+PHST- 2026/05/10 00:00 [pmc-release]
+AID - 10.1186/s41073-026-00212-3 [pii]
+AID - 212 [pii]
+AID - 10.1186/s41073-026-00212-3 [doi]
+PST - epublish
+SO  - Res Integr Peer Rev. 2026 May 10;11(1):24. doi: 10.1186/s41073-026-00212-3.
+
+PMID- 40670834
+OWN - NLM
+STAT- In-Process
+LR  - 20251030
+IS  - 1432-086X (Electronic)
+IS  - 0174-1551 (Linking)
+VI  - 48
+IP  - 11
+DP  - 2025 Nov
+TI  - Declaration of Non-use of Large Language Models in Academic Writing.
+PG  - 1682-1683
+LID - 10.1007/s00270-025-04123-6 [doi]
+FAU - Matsubara, Shigeki
+AU  - Matsubara S
+AUID- ORCID: 0000-0003-4378-221X
+AD  - Department of Obstetrics and Gynecology, Jichi Medical University, 3311-1, 
+      Shimotsuke, Tochigi, 329-0498, Japan. matsushi@jichi.ac.jp.
+AD  - Department of Obstetrics and Gynecology, Koga Red Cross Hospital, Koga, Ibaraki, 
+      Japan. matsushi@jichi.ac.jp.
+AD  - Medical Examination Center, Ibaraki Western Medical Center, 555 Otsuka, Chikusei, 
+      Ibaraki, 308-0813, Japan. matsushi@jichi.ac.jp.
+LA  - eng
+PT  - Letter
+DEP - 20250716
+PL  - United States
+TA  - Cardiovasc Intervent Radiol
+JT  - Cardiovascular and interventional radiology
+JID - 8003538
+SB  - IM
+COIS- Declarations. Conflict of interest: The author declares that there is no conflict 
+      of interest regarding this article. Ethical Approval: Not needed. Informed 
+      Consent: Not applicable. Patient Anonymity: Not applicable.
+EDAT- 2025/07/17 04:42
+MHDA- 2025/07/17 04:42
+CRDT- 2025/07/16 23:41
+PHST- 2025/06/01 00:00 [received]
+PHST- 2025/06/23 00:00 [accepted]
+PHST- 2025/07/17 04:42 [pubmed]
+PHST- 2025/07/17 04:42 [medline]
+PHST- 2025/07/16 23:41 [entrez]
+AID - 10.1007/s00270-025-04123-6 [pii]
+AID - 10.1007/s00270-025-04123-6 [doi]
+PST - ppublish
+SO  - Cardiovasc Intervent Radiol. 2025 Nov;48(11):1682-1683. doi: 
+      10.1007/s00270-025-04123-6. Epub 2025 Jul 16.
