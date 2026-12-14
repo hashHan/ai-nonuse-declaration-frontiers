@@ -14,21 +14,21 @@ Dec 14, 2026 · @Someone
 
 ## 서론
 
-생성형 인공지능(AI) 도구는 이제 과학 논문 작성에 널리 쓰이고 있다. 과잉 어휘 분석에 따르면 2024년 PubMed 초록의 최소 13.5%가 대규모 언어모델(LLM)을 거쳤고 \[1\], 정신건강 연구자 714명을 대상으로 한 설문에서는 69.5%가 연구에 LLM을 쓴다고 답했다 \[2\]. 대부분의 저널이 이런 사용의 공개를 요구하지만, 출판된 논문에서 명시적인 공개는 여전히 드물다 \[3\].
+생성형 인공지능(AI) 도구는 이제 과학 논문 작성에 널리 쓰이고 있다. 과잉 어휘 분석에 따르면 2024년 PubMed 초록의 최소 13.5%가 대규모 언어모델(LLM)을 거쳤고 \[1\], 정신건강 연구자 714명을 대상으로 한 설문에서는 69.5%가 연구에 LLM을 쓴다고 답했다 \[2\]. 대부분의 저널이 이런 사용의 공개를 요구하지만, 출판된 논문에서 명시적인 공개는 여전히 드물다 \[3\]. 투고 단계의 자료에서도 AI 사용을 밝힌 원고는 JAMA Network 13개 저널에서 3.3%, BMJ 저널에서 5.7%에 그쳤다 \[4,5\].
 
-공개를 측정하는 일은 생각보다 어렵다. 선언란이 의무가 아니면, 진술이 없는 논문과 AI를 쓰지 않은 논문을 구분할 수 없다. 최근 의학 논문 97,916편을 분석한 연구는 명시적 미사용 선언의 71.1%가 한 출판사, 즉 모든 논문에 생성형 AI 사용 여부를 선언하게 하는 Frontiers에서 나왔다고 보고했다 \[4\]. 저자들은 이 선언을 저자의 행동이 아니라 투고 시스템이 만든 산물로 해석했다.
+공개를 측정하는 일은 생각보다 어렵다. 선언란이 의무가 아니면, 진술이 없는 논문과 AI를 쓰지 않은 논문을 구분할 수 없다. 최근 의학 논문 97,916편을 분석한 연구는 명시적 미사용 선언의 71.1%가 한 출판사, 즉 모든 논문에 생성형 AI 사용 여부를 선언하게 하는 Frontiers에서 나왔다고 보고했다 \[6\]. 저자들은 이 선언을 저자의 행동이 아니라 투고 시스템이 만든 산물로 해석했다.
 
 그러나 바로 이 의무 양식 덕분에 완전한 분모가 생긴다. 모든 논문이 답해야 하기 때문이다. 이에 본 연구는 Frontiers 논문 중 생성형 AI 미사용을 선언한 논문의 비율이 시간에 따라 어떻게 변했는지 분석했다. AI 사용이 늘어나는데도 저자들이 미사용을 선언한다면, 미사용 선언 비율은 유지되거나 오히려 늘 것으로 예상했다.
 
 ## 방법
 
-**설계와 자료원.** 출판 논문을 분석 단위로 하는 반복 단면 메타연구를 수행했고, 보고는 STROBE 지침 \[5\]을 준용했다. 자료는 Europe PMC에서 2026년 12월 14일에 수집했으며, Frontiers 논문은 DOI 접두사(10.3389)로 식별하고 전문(full text)이 제공되는 논문으로 한정했다.
+**설계와 자료원.** 출판 논문을 분석 단위로 하는 반복 단면 메타연구를 수행했고, 보고는 STROBE 지침 \[7\]을 준용했다. 자료는 Europe PMC에서 2026년 12월 14일에 수집했으며, Frontiers 논문은 DOI 접두사(10.3389)로 식별하고 전문(full text)이 제공되는 논문으로 한정했다.
 
 **분석 기간.** Frontiers 논문 중 "Generative AI statement" 섹션이 있는 논문의 비율은 2024년 4분기 9%에서 2025년 3분기 95%로 늘었다. 이에 선언 양식이 정착된 2025년 3분기부터 2026년 4분기(2026년 12월 14일까지) 사이 6개 분기를 분석했다.
 
 **표본 추출.** 분기마다 2단계 무작위 추출을 했다. 먼저 분기 내 15일을 무작위로 고르고, 그 날짜에 발행된 논문 전체에서 200편을 무작위로 뽑았다(난수 시드 고정). 분기당 표본 크기(200편)는 실무적으로 정했으며, 이 크기에서 비율의 95% 신뢰구간 반폭은 비율이 90%일 때 약 ±4%p, 50%일 때 약 ±7%p다.
 
-**분류.** 각 논문의 전문 XML에서 "Generative AI statement" 섹션을 추출했다. 첫 문장이 생성형 AI를 사용하지 않았다고 밝히면 미사용, 사용했다고 밝히면 사용으로 분류했다. 자동 분류가 불확실한 23편은 원문을 다시 열어 확인했고, 그중 5편은 저자가 독립적으로 검증했다. 정정 공지, 전문을 수집하지 못한 논문, 선언 섹션이 없는 논문은 제외했다.
+**분류.** 각 논문의 전문 XML에서 "Generative AI statement" 섹션을 추출했다. 첫 문장이 생성형 AI를 사용하지 않았다고 밝히면 미사용, 사용했다고 밝히면 사용으로 분류했다. 자동 분류가 불확실한 23편은 Claude와 저자가 각각 원문과 대조해 분류했다. 저자는 Claude의 판정을 보지 않았고, 두 판정은 21편(91.3%)에서 일치했으며(κ = 0.87), 불일치 2편은 원문을 함께 다시 확인해 결정했다. 정정 공지, 전문을 수집하지 못한 논문, 선언 섹션이 없는 논문은 제외했다.
 
 **통계 분석.** 결과변수는 생성형 AI 미사용 선언 여부, 노출변수는 발행 분기(2025년 3분기 = 1 … 2026년 4분기 = 6)였다. 분기별 미사용 선언 비율을 Wilson 95% 신뢰구간과 함께 계산했고, 시간 추세는 Cochran-Armitage 추세 검정으로 평가했다. 날짜 단위 군집 추출의 영향을 보기 위해, 민감도 분석으로 분기 순서를 독립변수로 한 로지스틱 회귀에 발행일 단위 군집 강건 표준오차를 적용했고, 논문 유형(원저, 종설, 기타)을 보정한 분석도 했다. 유의수준은 양측 0.05로 했다. 자료 수집과 분류는 JavaScript로 Europe PMC REST API를 호출해 수행했고, 통계 분석은 Python 3.13과 statsmodels 0.15.0으로 했다. 코드는 공개 저장소에서 볼 수 있다.
 
@@ -40,15 +40,13 @@ Dec 14, 2026 · @Someone
 
 ![그림](figure_en.png)
 
-*그림. Europe PMC, Frontiers 표본 1,152편 · 2025 Q3–2026 Q4 (12월 14일까지)*
-
 감소 폭은 2026년 3분기에 가장 컸다. 미사용을 선언하면서 같은 선언문에 AI 도구 이름을 적은 모순 사례는 2건이었다.
 
 ## 고찰
 
 예상과 달리, 모든 논문이 AI 사용 여부를 밝혀야 하는 Frontiers에서 미사용 선언 비율은 1년 사이 92.6%에서 68.1%로 줄었고, 사용 선언은 4배 이상 늘었다. 다만 같은 기간 Frontiers의 분기별 출판량이 약 1.5배로 늘어, 미사용 선언 논문의 추정 편수는 오히려 늘었다(2025년 3분기 약 18,100편, 2026년 3분기 약 21,100편). 줄어든 것은 편수가 아니라 비율이다. 의무 선언 환경에서 AI 사용을 밝히는 저자가 빠르게 늘고 있다는 뜻이다.
 
-서론에서는 AI 사용이 늘어나는데도 저자들이 미사용을 선언한다면 미사용 선언 비율이 유지되거나 늘 것으로 예상했다. 이 예상은 지지되지 않았으며, 이 자료에서는 과소 보고가 시간에 따라 늘고 있다는 근거를 찾지 못했다. Jarrett 등은 Frontiers의 미사용 선언을 투고 양식이 만든 형식적 산물로 해석했다 \[4\]. 만약 미사용 선언이 저자가 확인 없이 넘기는 형식적 응답이라면, 양식과 문구가 그대로인 동안 응답 비율도 크게 변하지 않아야 한다. 그런데 선언 문구가 같았던 2026년 안에서도 미사용 선언은 1분기 86.9%에서 4분기 68.1%로 약 19%p 줄었다. 출판사, 양식, 문구가 모두 같은 상황에서 달라진 것은 시간뿐이므로, 이 변화는 양식이 아니라 저자 쪽의 변화에서 비롯된 것으로 보인다. 그 변화는 실제 AI 사용의 증가일 수도 있고, 사용을 밝히는 것에 대한 부담이 줄어든 것일 수도 있으며, 이 자료만으로는 둘을 구분할 수 없다. 어느 쪽이든, 저자들의 답이 양식에만 묶여 있지 않다는 점에서 Jarrett 등의 해석과는 다른 그림을 보여준다. 2026년 1분기의 선언 문구 변경 이후보다 2026년 3분기에 감소 폭이 더 컸다는 점도 문구 변경만으로는 이 추세를 설명하기 어렵게 한다.
+서론에서는 AI 사용이 늘어나는데도 저자들이 미사용을 선언한다면 미사용 선언 비율이 유지되거나 늘 것으로 예상했다. 이 예상은 지지되지 않았으며, 이 자료에서는 과소 보고가 시간에 따라 늘고 있다는 근거를 찾지 못했다. Jarrett 등은 Frontiers의 미사용 선언을 투고 양식이 만든 형식적 산물로 해석했다 \[6\]. 만약 미사용 선언이 저자가 확인 없이 넘기는 형식적 응답이라면, 양식과 문구가 그대로인 동안 응답 비율도 크게 변하지 않아야 한다. 그런데 선언 문구가 같았던 2026년 안에서도 미사용 선언은 1분기 86.9%에서 4분기 68.1%로 약 19%p 줄었다. 출판사, 양식, 문구가 모두 같은 상황에서 달라진 것은 시간뿐이므로, 이 변화는 양식이 아니라 저자 쪽의 변화에서 비롯된 것으로 보인다. 그 변화는 실제 AI 사용의 증가일 수도 있고, 사용을 밝히는 것에 대한 부담이 줄어든 것일 수도 있으며, 이 자료만으로는 둘을 구분할 수 없다. 어느 쪽이든, 저자들의 답이 양식에만 묶여 있지 않다는 점에서 Jarrett 등의 해석과는 다른 그림을 보여준다. 2026년 1분기의 선언 문구 변경 이후보다 2026년 3분기에 감소 폭이 더 컸다는 점도 문구 변경만으로는 이 추세를 설명하기 어렵게 한다.
 
 그럼에도 2026년 말에도 논문의 약 3분의 2가 미사용을 선언했다. 연구자의 다수가 LLM을 쓴다는 설문 결과 \[2\]와 초록 어휘 분석 \[1\]에 비추어 보면, 이 수치는 여전히 남아 있는 과소 보고와 일치한다. 다만 이들 연구는 집단과 측정 방법이 달라 직접 비교할 수 없다. 미사용을 선언하면서 AI 도구 이름을 함께 적은 모순 사례와 선언 섹션의 출판 오류는, 템플릿 선언이 항상 정확하지는 않다는 점도 보여준다.
 
@@ -61,8 +59,10 @@ Dec 14, 2026 · @Someone
 1. Kobak D, González-Márquez R, Horvát EÁ, Lause J. Delving into LLM-assisted writing in biomedical publications through excess vocabulary. Sci Adv. 2025;11(27):eadt3813. doi:10.1126/sciadv.adt3813
 2. Linardon J, Messer M, Anderson C, Liu C, McClure Z, Jarman HK, et al. Role of large language models in mental health research: an international survey of researchers' practices and perspectives. BMJ Ment Health. 2025;28(1):e301787. doi:10.1136/bmjment-2025-301787
 3. He Y, Bu Y. Academic journals' AI policies fail to curb the surge in AI-assisted academic writing. Proc Natl Acad Sci U S A. 2026;123(9):e2526734123. doi:10.1073/pnas.2526734123
-4. Jarrett P, Farooqi S, Quinn G, Chapman W, Jamieson A, Cao D. Artificial intelligence transparency statements and publication governance in medical literature: cross-sectional analysis of 97,916 articles, 2015–2026. Res Integr Peer Rev. 2026. doi:10.1186/s41073-026-00260-9 (Article in Press)
-5. von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP. Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. BMJ. 2007;335(7624):806-8. doi:10.1136/bmj.39335.541782.AD
+4. Perlis RH, Flanagin A, Kendall-Taylor J, Berkwits M, Bibbins-Domingo K. Author disclosure of use of AI in submissions to 13 JAMA Network journals. JAMA. 2026;335(8):717-719. doi:10.1001/jama.2025.25300
+5. AlFayyad I, Zeegers MP, Bouter L, Macdonald H, Schroter S. Self-disclosed use of AI in research submissions to BMJ journals. JAMA. 2026;335(8):719-721. doi:10.1001/jama.2025.25688
+6. Jarrett P, Farooqi S, Quinn G, Chapman W, Jamieson A, Cao D. Artificial intelligence transparency statements and publication governance in medical literature: cross-sectional analysis of 97,916 articles, 2015–2026. Res Integr Peer Rev. 2026. doi:10.1186/s41073-026-00260-9 (Article in Press)
+7. von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP. Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. BMJ. 2007;335(7624):806-8. doi:10.1136/bmj.39335.541782.AD
 
 ## 재정 지원, 이해 상충, 자료 공개
 
@@ -76,7 +76,7 @@ Dec 14, 2026 · @Someone
 
 저자는 이 연구와 원고 작성에 Claude(Anthropic, Claude Opus 5.5, 2026년 12월)를 사용했다. Claude는 문헌 검색식 작성과 1차 스크리닝, 표본 추출·수집·규칙 기반 분류 코드의 작성과 실행, 자동 분류가 불확실한 23편의 재확인, 통계 계산과 그림 작성, 원고 초안 작성과 영어 번역을 도왔다.
 
-연구 질문과 설계의 결정, 결과 해석, 원고의 검토와 수정은 저자가 했으며, 재확인한 분류 중 일부는 저자가 원문으로 직접 검증했다. 참고문헌은 저자가 원문과 대조해 서지와 인용 내용을 확인했고, 통계 결과는 저자가 입력값과 식을 다른 AI 도구(Google Gemini)에 따로 넣어 결과를 알리지 않은 채로 재계산해 일치를 확인했다. 저자는 논문의 모든 내용에 대해 책임을 진다. 단계별 AI 사용 기록은 요청 시 제공한다.
+연구 질문과 설계의 결정, 결과 해석, 원고의 검토와 수정은 저자가 했으며, 재확인 대상 23편은 저자가 Claude의 판정을 보지 않고 독립적으로 다시 분류했다. 참고문헌은 저자가 원문과 대조해 서지와 인용 내용을 확인했고, 통계 결과는 저자가 입력값과 식을 다른 AI 도구(Google Gemini)에 따로 넣어 결과를 알리지 않은 채로 재계산해 일치를 확인했다. 저자는 논문의 모든 내용에 대해 책임을 진다. 단계별 AI 사용 기록은 요청 시 제공한다.
 
 ## 부록
 

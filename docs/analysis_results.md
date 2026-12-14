@@ -5,7 +5,7 @@
 - 기간: 2025 Q3 ~ 2026 Q4 (2026 Q4는 12월 14일까지)
 - 표본: 2단계 무작위 추출 (분기마다 15일 무작위 선택 → 그 날짜 논문 전체를 풀로 → 200편 무작위 추출), 시드 20261214 (code/sample_and_classify.js)
 - 분류: 원문 XML의 "Generative AI statement" 섹션 첫 문장이 "The author(s) declare(d) ..." 형식일 때 판정. "not used" 또는 "no (Gen/Generative) AI ... used"면 미사용, "was used"면 사용
-- 자동 분류에서 걸린 23편은 Claude가 원문을 다시 열어 재확인 (data/processed/recheck_23.csv), 그중 5편은 저자가 직접 검증
+- 자동 분류에서 걸린 23편은 Claude가 원문을 다시 열어 재확인 (data/processed/recheck_23.csv). 저자가 Claude 판정을 보지 않고 23편을 독립 분류해 21편 일치(κ 0.87), 불일치 2편은 원문 재확인 후 합의(recheck_23_author_blind.csv)
 - 원자료: data/raw/frontiers_ai_statement_sample_2025Q3-2026Q4.csv (1,200행; 재확인 전 자동 분류 결과)
 
 ## 표본 흐름

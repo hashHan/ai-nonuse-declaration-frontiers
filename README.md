@@ -1,6 +1,8 @@
 # Declining proportion of generative AI non-use declarations under a mandatory disclosure form
 
-Research Letter project (2026-12). Serial cross-sectional meta-research on the "Generative AI statement" in Frontiers journals, 2025 Q3–2026 Q4.
+> **Canonical version:** the MetaArXiv preprint, DOI: [to be added]. The `manuscript/` folder is a record of how the manuscript was written, not the version of record.
+
+This repository documents a serial cross-sectional meta-research study of the "Generative AI statement" in Frontiers journals (2025 Q3–2026 Q4), together with a stepwise record of how AI (Claude, Gemini) and the author contributed at each stage.
 
 **Main finding:** In a random sample of 1,152 Frontiers articles, the proportion declaring non-use of generative AI fell from 92.6% (2025 Q3) to 68.1% (2026 Q4); Cochran–Armitage z = −8.62, p < 0.001.
 
@@ -8,15 +10,18 @@ Research Letter project (2026-12). Serial cross-sectional meta-research on the "
 
 | Path | What it holds |
 | --- | --- |
-| `manuscript/manuscript_ko.md` | Korean draft (written first) |
-| `manuscript/manuscript_en.md` | English version |
-| `manuscript/figure_en.png` | Trend figure |
+| `manuscript/drafts/manuscript_ko.md` | Korean draft (written first) |
+| `manuscript/submitted/preprint_en.md` | English full version (posted as the preprint) |
+| `manuscript/submitted/jama_research_letter_en.md` | Abridged Research Letter version for journal submission |
+| `manuscript/submitted/figure_*.png` | Trend figures |
 | `data/raw/frontiers_ai_statement_sample_2025Q3-2026Q4.csv` | 1,200 sampled articles with automated classification (before manual recheck) |
-| `data/processed/recheck_23.csv` | 23 articles rechecked by hand and the final judgments |
+| `data/processed/recheck_23.csv` | 23 articles rechecked against the full text and the final judgments |
+| `data/processed/recheck_23_author_blind.csv` | Author's blinded classification of the same 23 articles vs Claude (21/23 agree, κ = 0.87) |
 | `data/processed/quarterly_results.csv` | Final counts used in the analysis |
 | `data/processed/frontiers_quarter_totals.csv` | Frontiers full-text articles and declaration-section counts per quarter |
 | `code/sample_and_classify.js` | Sampling and classification (run in the browser on Europe PMC) |
 | `code/stats.py` | Wilson 95% CI and Cochran–Armitage trend test |
+| `code/cluster_sensitivity.py` | Logistic regression with day-clustered SEs, article-type adjustment |
 | `literature/` | PubMed exports (264 and 20 records) and the screening table |
 | `docs/ai_use_log.md` | Stepwise record of AI use (Claude, Gemini) and author decisions |
 | `docs/analysis_results.md` | Analysis summary |
