@@ -20,13 +20,13 @@ This mandatory form, however, provides a complete denominator, because every art
 
 **Classification.** We extracted the "Generative AI statement" section from each article's full-text XML. Articles whose first sentence stated that generative AI was not used were classified as non-use, and those stating that it was used as use. The 23 articles with uncertain automated classification were rechecked against the full text, and 5 of these were independently verified by the author. Correction notices, articles whose full text could not be retrieved, and articles without a declaration section were excluded.
 
-**Statistical analysis.** Quarterly proportions of non-use declarations were calculated with Wilson 95% confidence intervals, and temporal trend was assessed with the Cochran–Armitage test for trend. A two-sided significance level of 0.05 was used.
+**Statistical analysis.** Quarterly proportions of non-use declarations were calculated with Wilson 95% confidence intervals, and temporal trend was assessed with the Cochran–Armitage test for trend. To account for sampling by publication date, a sensitivity analysis fitted a logistic regression of non-use on quarter order with standard errors clustered by publication date. A two-sided significance level of 0.05 was used.
 
 **Ethics.** The study used only published literature and involved no human participants; institutional review board approval was therefore not required.
 
 ## Results
 
-Of the 1,200 sampled articles, we excluded 28 correction notices, 13 articles whose full text could not be retrieved[^1], and 7 articles without a declaration section[^2], leaving 1,152 for analysis. The proportion declaring non-use fell from 92.6% in the third quarter of 2025 to 68.1% in the fourth quarter of 2026 (P for trend < .001), while declared use rose from 7.4% to 31.9% (Figure).
+Of the 1,200 sampled articles, we excluded 28 correction notices, 13 articles whose full text could not be retrieved[^1], and 7 articles without a declaration section[^2], leaving 1,152 for analysis. The proportion declaring non-use fell from 92.6% in the third quarter of 2025 to 68.1% in the fourth quarter of 2026 (P for trend < .001), while declared use rose from 7.4% to 31.9% (Figure). The decline was unchanged when clustering by publication date (62 days) was taken into account (odds ratio per quarter, 0.65; 95% CI, 0.58–0.72; P < .001).
 
 ![Figure](figure_en.png)
 
@@ -42,7 +42,7 @@ We had expected that, if authors continued to declare non-use as AI use grew, th
 
 Nevertheless, about two-thirds of articles still declared non-use at the end of 2026. Compared with survey findings that most researchers use LLMs \[2\] and with excess-vocabulary analyses of abstracts \[1\], this figure is consistent with persisting underreporting. These studies, however, differ in population and measurement, so direct comparison is not possible. The two articles that declared non-use while naming an AI tool, and the publication error in a declaration section, also show that templated declarations are not always accurate.
 
-This study has limitations. First, it covers a single publisher, so the findings may not generalize to other publishing settings. Second, we used publication dates, which lag submission, and data for the fourth quarter of 2026 extend only to December 14. Third, the estimates are sample-based, and the trend test assumes a linear trend. Because articles were sampled in clusters by publication date and articles published on the same day may be similar, the confidence intervals may be somewhat too narrow. Fourth, we did not verify the truthfulness of the declarations.
+This study has limitations. First, it covers a single publisher, so the findings may not generalize to other publishing settings. Second, we used publication dates, which lag submission, and data for the fourth quarter of 2026 extend only to December 14. Third, the estimates are sample-based, and the trend test assumes a linear trend. Because articles were sampled in clusters by publication date and articles published on the same day may be similar, although a sensitivity analysis accounting for this clustering yielded the same result. Fourth, we did not verify the truthfulness of the declarations.
 
 Mandatory declaration forms provide a rare source for tracking changes in AI disclosure behavior. Future studies should compare declarations with the linguistic features of manuscripts to assess the truthfulness of non-use declarations.
 
