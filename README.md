@@ -1,5 +1,7 @@
 # Declining proportion of generative AI non-use declarations under a mandatory disclosure form
 
+> **Data and code DOI:** https://doi.org/10.5281/zenodo.25186135
+>
 > **Canonical version:** the MetaArXiv preprint, DOI: [to be added]. The `manuscript/` folder is a record of how the manuscript was written, not the version of record.
 
 This repository documents a serial cross-sectional meta-research study of the "Generative AI statement" in Frontiers journals (2025 Q3–2026 Q4), together with a stepwise record of how AI (Claude, Gemini) and the author contributed at each stage.
