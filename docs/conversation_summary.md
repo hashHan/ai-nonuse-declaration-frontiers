@@ -26,3 +26,10 @@
 ## 남은 단계
 - 군집 효과 처리 결정, STROBE 체크리스트(7단계), 참고문헌 형식(8), 저널 선택·투고(9), 저자 기준·AI 공개 최종(10).
 - 투고 전 Jarrett 논문의 권·논문 번호 확인.
+
+## 2026-12-14 저녁까지 진행 상황
+- STROBE 22개 항목 점검 완료, 제목·초록·한계·재정 지원·이해 상충(Auctora)·자료 공개 반영
+- 저널: JAMA 본지 Research Letter(무료) → 거절 시 Science Editing. JAMA판(본문 약 650단어) 별도 작성
+- 저자 블라인드 재분류: 23편 중 21편 일치(κ 0.87)
+- Zenodo 개념 DOI 10.5281/zenodo.25186134, ORCID 0009-0004-4982-1886
+- 다음 할 일: Zotero 서지 대조(Jarrett 권·논문 번호, Perlis·AlFayyad 수치) → JAMA판 최종 검토 → Google Docs에서 Zotero 인용 → Zenodo v1.1.0 → MetaArXiv 프리프린트 → JAMA 투고
