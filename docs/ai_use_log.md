@@ -58,3 +58,9 @@
 | 8. 참고문헌 (Zotero) | JAMA판을 Google Docs로 생성(Drive 연결), Zotero 인용 위치 안내, 생성된 목록을 읽어 AMA 형식과 다른 서지 정보(쪽 범위, 제목 대소문자) 지적 | Google Docs에서 Zotero로 본문 인용 6곳과 참고문헌 목록 직접 생성(AMA 11판), Zotero 서지 정보 직접 수정 |
 | 9. 자료 공개·프리프린트 (2026-12-15) | 최종 PDF 생성(Google Docs), 저장소 갱신, v1.1.0 릴리스 문구 작성(세션 권한상 릴리스 생성 불가), MetaArXiv 입력 항목 안내 | v1.1.0 릴리스 직접 발행(Zenodo 자동 보관), MetaArXiv 제출, OSF 프로필 이름 수정 |
 | 9. JAMA 투고 준비 | JAMA 투고 규정 재확인, 커버 레터·eMethods 부록(Word)·STROBE 체크리스트·벡터 그림 작성 | 커버 레터 연락처 직접 입력 예정, 투고 시점 결정 |
+
+## 2026-12-15 — Similarity (plagiarism) self-check
+- AI (Claude) compared the JAMA Research Letter text with cited references using 5-word n-gram overlap computed in the browser: Jarrett (Springer page), Kobak (Sci Adv full text), He & Bu (PNAS full text), Linardon (Europe PMC abstract), STROBE (Europe PMC abstract). Overlapping runs of ≥5 words: 0 for all.
+- Perlis and AlFayyad (JAMA Netw Open) not checked: publisher site blocked automated access.
+- Five distinctive manuscript sentences were web-searched in quotes; no matching text found.
+- Limitation: not a commercial similarity check (e.g., iThenticate); the journal runs its own check at submission.
