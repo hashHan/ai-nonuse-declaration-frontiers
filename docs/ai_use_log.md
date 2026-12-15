@@ -56,3 +56,4 @@
 | 8. 참고문헌 | Zotero 사용법 안내(DOI로 불러오기, AMA 형식, Google Docs 연동), 서지 오류 확인 도움 | Zotero 설치, DOI 7개 직접 불러오기, STROBE 첫 저자 이름(von Elm) 수정 |
 | 8. 참고문헌 검증 (2026-12-15) | Claude in Chrome으로 Jarrett 원문 확인(권·논문 번호 미배정, 71.1% 수치 일치); JAMA·PubMed는 봇 확인으로 접근하지 못함 | Perlis(3.3%)와 AlFayyad(5.7%) 원문 직접 확인, 서지 일치 확인 |
 | 8. 참고문헌 (Zotero) | JAMA판을 Google Docs로 생성(Drive 연결), Zotero 인용 위치 안내, 생성된 목록을 읽어 AMA 형식과 다른 서지 정보(쪽 범위, 제목 대소문자) 지적 | Google Docs에서 Zotero로 본문 인용 6곳과 참고문헌 목록 직접 생성(AMA 11판), Zotero 서지 정보 직접 수정 |
+| 9. 자료 공개·프리프린트 (2026-12-15) | 최종 PDF 생성(Google Docs), 저장소 갱신, v1.1.0 릴리스 문구 작성(세션 권한상 릴리스 생성 불가), MetaArXiv 입력 항목 안내 | v1.1.0 릴리스 직접 발행(Zenodo 자동 보관), MetaArXiv 제출, OSF 프로필 이름 수정 |
