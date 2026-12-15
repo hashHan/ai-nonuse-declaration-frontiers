@@ -54,3 +54,4 @@
 | 9. 프리프린트 | 프리프린트 장단점과 서버(medRxiv, MetaArXiv) 비교 | 프리프린트 게시 결정 |
 | 9. 자료 공개 | 저장소 정리(drafts/submitted, README 기준판 명시), GitHub 릴리스 문구와 Zenodo 연결 절차 안내, 발급 DOI를 원고 네 곳에 반영 | Auctora를 고려해 원고 작성 과정까지 공개하기로 결정; 저장소 공개 전환, Zenodo 연결, v1.0.0 릴리스(버전 DOI 10.5281/zenodo.25186135, 개념 DOI 10.5281/zenodo.25186134); ORCID 0009-0004-4982-1886 제공 |
 | 8. 참고문헌 | Zotero 사용법 안내(DOI로 불러오기, AMA 형식, Google Docs 연동), 서지 오류 확인 도움 | Zotero 설치, DOI 7개 직접 불러오기, STROBE 첫 저자 이름(von Elm) 수정 |
+| 8. 참고문헌 검증 (2026-12-15) | Claude in Chrome으로 Jarrett 원문 확인(권·논문 번호 미배정, 71.1% 수치 일치); JAMA·PubMed는 봇 확인으로 접근하지 못함 | Perlis(3.3%)와 AlFayyad(5.7%) 원문 직접 확인, 서지 일치 확인 |
