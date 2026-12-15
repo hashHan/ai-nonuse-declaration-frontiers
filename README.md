@@ -13,8 +13,9 @@ This repository documents a serial cross-sectional meta-research study of the "G
 | Path | What it holds |
 | --- | --- |
 | `manuscript/drafts/manuscript_ko.md` | Korean draft (written first) |
-| `manuscript/submitted/preprint_en.md` | English full version (posted as the preprint) |
-| `manuscript/submitted/jama_research_letter_en.md` | Abridged Research Letter version for journal submission |
+| `manuscript/submitted/final_research_letter.pdf` | Final Research Letter (references generated with Zotero, AMA 11th ed.); the version posted as the preprint and submitted to the journal |
+| `manuscript/submitted/jama_research_letter_en.md` | Earlier markdown draft of the Research Letter |
+| `manuscript/submitted/preprint_en.md` | Longer English version (not posted) |
 | `manuscript/submitted/figure_*.png` | Trend figures |
 | `data/raw/frontiers_ai_statement_sample_2025Q3-2026Q4.csv` | 1,200 sampled articles with automated classification (before manual recheck) |
 | `data/processed/recheck_23.csv` | 23 articles rechecked against the full text and the final judgments |
