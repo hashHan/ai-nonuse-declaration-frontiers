@@ -164,6 +164,8 @@ observational studies. BMJ. 2007;335(7624):806-808. doi:10.1136/bmj.39335.541782
 3/4
 
 Article Information
+Access to Data and Data Analysis: Dr Han had full access to all of the data in the study and takes
+responsibility for the integrity of the data and the accuracy of the data analysis.
 Conflict of Interest Disclosures: The author is developing a platform for recording AI and author
 contributions to manuscripts (Auctora). No other disclosures were reported.
 Funding/Support: None.
