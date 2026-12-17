@@ -2,7 +2,7 @@
 
 > **Data and code DOI:** https://doi.org/10.5281/zenodo.25186134 (all versions)
 >
-> **Canonical version:** the MetaArXiv preprint, DOI: [to be added]. The `manuscript/` folder is a record of how the manuscript was written, not the version of record.
+> **Canonical version:** the MetaArXiv preprint, Han H. MetaArXiv; 2026. doi:[10.31222/osf.io/dbxak_v1](https://doi.org/10.31222/osf.io/dbxak_v1) (posted December 16, 2026). The `manuscript/` folder is a record of how the manuscript was written, not the version of record.
 
 This repository documents a serial cross-sectional meta-research study of the "Generative AI statement" in Frontiers journals (2025 Q3–2026 Q4), together with a stepwise record of how AI (Claude, Gemini) and the author contributed at each stage.
 
@@ -13,7 +13,7 @@ This repository documents a serial cross-sectional meta-research study of the "G
 | Path | What it holds |
 | --- | --- |
 | `manuscript/drafts/manuscript_ko.md` | Korean draft (written first) |
-| `manuscript/submitted/final_research_letter.pdf` | Final Research Letter (references generated with Zotero, AMA 11th ed.); the version posted as the preprint and submitted to the journal |
+| `manuscript/submitted/final_research_letter.pdf` | Final Research Letter (references generated with Zotero, AMA 11th ed.); the version posted as the preprint (v1). The version submitted to JAMA (manuscript JAMA26-14204) adds only the Access to Data and Data Analysis statement |
 | `manuscript/submitted/jama_research_letter_en.md` | Earlier markdown draft of the Research Letter |
 | `manuscript/submitted/preprint_en.md` | Longer English version (not posted) |
 | `manuscript/submitted/figure_*.png` | Trend figures |
