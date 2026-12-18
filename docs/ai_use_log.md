@@ -68,3 +68,8 @@
 ## 2026-12-16 — JAMA submission
 - Submitted to JAMA as a Research Letter (manuscript JAMA26-14204). Claude formatted the Word manuscript (double spacing, page order, title page with word count 662), fixed the cover letter to 1 page, and guided the author through the online submission form; the author entered and approved all fields.
 - Content Creation (AI use) disclosed as "Yes"; conflict of interest (Auctora) disclosed; data/code sharing statement points to Zenodo 10.5281/zenodo.25186134.
+
+## 2026-12-19 — JAMA decision and European Science Editing version
+- JAMA declined the Research Letter without external review (18 Dec 2026).
+- Claude compared meta-research journals (fees, formats); the author chose European Science Editing (diamond OA).
+- Claude expanded the long English version into an ESE original article (structured abstract, UK spelling, end matter per ESE instructions), redrew Figure 1 (label "non-use"; AI-assisted plotting disclosed in caption), and drafted Supplementary Files 1–2 and a cover letter declaring the MetaArXiv preprint. The author reviews and approves before submission.
