@@ -105,7 +105,7 @@ const endMatter = [
   H1('Authorship contributions (CRediT)'),
   P('Haeseong Han: conceptualization, methodology, investigation, data curation, formal analysis, visualization, writing – original draft, writing – review and editing.'),
   H1('Acknowledgements'),
-  P('Use of AI tools is described in the Methods. An earlier, shorter version of this manuscript was posted as a preprint on MetaArXiv (https://doi.org/10.31222/osf.io/dbxak_v1).'),
+  P('Statement on AI-assisted writing and analysis: Claude (Claude Opus 5.5; Anthropic) was used to draft and translate the manuscript text, write and run code for data retrieval, classification and statistical analysis, classify uncertain statements and write the plotting code for Figure 1; Google Gemini (Google) was used to recompute the statistical results. The author reviewed and edited all output and takes full responsibility for the content. Details are given in the Methods (Use of AI tools) and Supplementary File 1. An earlier, shorter version of this manuscript was posted as a preprint on MetaArXiv (https://doi.org/10.31222/osf.io/dbxak_v1).'),
   H1('Data-sharing statement'),
   P('The sample data, classification results, analysis code and record of AI use are openly available under a CC BY 4.0 licence at Zenodo (https://doi.org/10.5281/zenodo.25186134) and GitHub (https://github.com/hashHan/ai-nonuse-declaration-frontiers).'),
   H1('Funding'),
