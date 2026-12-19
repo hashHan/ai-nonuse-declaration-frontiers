@@ -73,3 +73,6 @@
 - JAMA declined the Research Letter without external review (18 Dec 2026).
 - Claude compared meta-research journals (fees, formats); the author chose European Science Editing (diamond OA).
 - Claude expanded the long English version into an ESE original article (structured abstract, UK spelling, end matter per ESE instructions), redrew Figure 1 (label "non-use"; AI-assisted plotting disclosed in caption), and drafted Supplementary Files 1–2 and a cover letter declaring the MetaArXiv preprint. The author reviews and approves before submission.
+
+## 2026-12-19 — European Science Editing submission
+- Submitted to European Science Editing as an Original Article (submission #228406; conventional peer review). Claude filled the EASE Interactive Checklist (signature inserted from the author's handwritten signature; AI-related optional items left unticked because they did not apply), split it into the Ethics Checklist and the Contributions/COI form, added an AI statement to the Acknowledgements, dated the cover letter, uploaded the files to the author's Google Drive and guided each submission step. The author entered and approved all fields.

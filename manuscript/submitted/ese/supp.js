@@ -70,7 +70,7 @@ const s2=doc([ T('Supplementary File 2. STROBE checklist (cross-sectional studie
 
 const L=t=>new Paragraph({ spacing:{ line:276, lineRule:'auto', after:160 }, children:(Array.isArray(t)?t:[t]).map(x=>typeof x==='string'?new TextRun(x):x) });
 const cover=new Document({ styles, sections:[{ properties:{ page }, children:[
-  L('[Date of submission]'), L('The Editor'), L('European Science Editing'),
+  L('19 December 2026'), L('The Editor'), L('European Science Editing'),
   L([B('Re: Original article submission, “'+TITLE+'”')]),
   L('Dear Editor,'),
   L('I am submitting the enclosed original article for consideration in European Science Editing.'),
